@@ -1,0 +1,1224 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Adedayo Adesanmi | Product &amp; Web Design</title>
+<meta name="description" content="Adedayo Adesanmi, design lead for product, web and brand. Case studies: the RKY Careers website, the Styke web and mobile app, and a budgeting app, plus campaigns and motion.">
+<meta property="og:title" content="Adedayo Adesanmi | Product &amp; Web Design">
+<meta property="og:description" content="Websites and apps, from the first user flow to the version that ships.">
+<meta name="theme-color" content="#120A06">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<script>document.documentElement.classList.add("js");setTimeout(()=>{if(!window.__ok)document.documentElement.classList.remove("js")},2500)</script>
+<style>
+/* VOICE: a design lead talking plainly about real work; no slogans, no invented numbers.
+   IDEA: every project gets its own lit "stage" in its product colour, set inside a warm espresso room lit by orange.
+   PICTURE: devices floating over soft gradient stages, and screens you can actually tap through.
+   COLOUR and TYPE: espresso #120A06, cream text, hot orange #FF6A2B with ember glows; Syne display, Manrope text.
+   LAYOUT: floating pill nav; hero with a 3D device cluster; case studies as chapters with a sticky contents rail. */
+:root{color-scheme:dark;--bg:#120A06;--bg2:#1A0F09;--cream:#FFF1E6;--mut:#C9B4A4;--mut2:#9C8576;--line:rgba(255,214,190,.12);--card:rgba(255,236,222,.045);--acc:#FF6A2B;--acc2:#FFB08A;--ease:cubic-bezier(.2,.75,.2,1)}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:90px}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{transition:none!important;animation:none!important}}
+body{margin:0;background:var(--bg);color:var(--cream);font:16.5px/1.62 Manrope,system-ui,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+body::before{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;background:radial-gradient(60vw 50vw at 85% -10%,#ff6a2b2e,transparent 60%),radial-gradient(50vw 40vw at -10% 40%,#b8401a24,transparent 60%),radial-gradient(60vw 50vw at 70% 110%,#ff8a4a1c,transparent 60%)}
+body::after{content:"";position:fixed;inset:0;z-index:100;pointer-events:none;opacity:.07;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit}
+h1,h2,h3,h4{font-family:Syne,Manrope,sans-serif;margin:0;letter-spacing:-.02em;text-wrap:balance;line-height:1.02}
+p{margin:0}
+:focus-visible{outline:3px solid var(--acc);outline-offset:3px;border-radius:8px}
+.skip{position:absolute;left:12px;top:-60px;z-index:300;background:var(--acc);color:#1a0b04;padding:10px 16px;border-radius:10px;font-weight:800}
+.skip:focus{top:12px}
+.wrap{max-width:1200px;margin-inline:auto;padding-inline:max(4vw,18px)}
+.sec{padding-block:clamp(70px,9vw,130px)}
+.eyebrow{display:inline-flex;align-items:center;gap:10px;font-size:13px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:var(--acc2)}
+.eyebrow::before{content:"";width:22px;height:2px;background:var(--acc);border-radius:2px}
+.h2{font-size:clamp(36px,5.4vw,72px);font-weight:800;margin-top:14px}
+.lead{font-size:clamp(17px,1.5vw,20px);color:var(--mut);max-width:38em;margin-top:16px}
+.btn{position:relative;display:inline-flex;align-items:center;gap:10px;min-height:52px;padding:0 24px;border-radius:999px;font:800 15px/1 Manrope,sans-serif;text-decoration:none;border:1.5px solid var(--line);background:var(--card);color:var(--cream);cursor:pointer;transition:background .25s,border-color .25s,transform .25s var(--ease)}
+.btn:hover{border-color:var(--acc2)}
+.btn.or{background:var(--acc);border-color:var(--acc);color:#1d0b03}
+.btn.or:hover{background:#ff8048}
+.btn .ar{transition:transform .25s var(--ease)}
+.btn:hover .ar{transform:translateX(4px)}
+
+/* nav */
+.nav{position:fixed;z-index:80;top:14px;left:50%;transform:translateX(-50%);width:min(1160px,calc(100% - 24px));display:flex;align-items:center;gap:8px;padding:8px 8px 8px 10px;border-radius:999px;background:rgba(26,15,9,.72);backdrop-filter:blur(14px) saturate(1.3);-webkit-backdrop-filter:blur(14px) saturate(1.3);border:1px solid var(--line);box-shadow:0 10px 40px -10px #0008}
+.nav .prog{position:absolute;left:22px;right:22px;bottom:-1px;height:2px;border-radius:2px;background:var(--acc);transform-origin:0 50%;transform:scaleX(var(--p,0))}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none;font-weight:800;font-size:15px;padding-right:6px}
+.logo b{display:grid;place-items:center;width:38px;height:38px;border-radius:50%;background:conic-gradient(from 200deg,#ff6a2b,#ffb08a,#ff6a2b);color:#1d0b03;font:800 14px Syne}
+.nav .links{display:flex;gap:2px;margin-left:auto}
+.nav .links a{padding:10px 14px;border-radius:999px;text-decoration:none;font-weight:700;font-size:14.5px;color:var(--mut);transition:color .2s,background .2s}
+.nav .links a:hover{color:var(--cream)}
+.nav .links a.on{color:var(--cream);background:rgba(255,236,222,.08)}
+.nav .btn{min-height:44px;padding:0 18px;font-size:14px}
+.mb{display:none;margin-left:auto;min-height:44px;padding:0 16px;border-radius:999px;border:1.5px solid var(--line);background:none;color:var(--cream);font:800 14px Manrope;cursor:pointer}
+.mm{position:fixed;z-index:79;top:78px;left:12px;right:12px;padding:10px;border-radius:22px;background:rgba(26,15,9,.96);border:1px solid var(--line);display:grid;gap:2px;box-shadow:0 20px 50px #000a}
+.mm[hidden]{display:none}
+.mm a{padding:14px 16px;border-radius:14px;text-decoration:none;font:700 20px Syne}
+.mm a:hover{background:var(--card)}
+@media (max-width:900px){.nav .links,.nav .cta{display:none}.mb{display:inline-flex;align-items:center}}
+
+/* hero */
+.hero{min-height:100svh;display:grid;align-items:center;padding-top:110px;padding-bottom:60px}
+.hgrid{display:grid;grid-template-columns:minmax(0,1.02fr) minmax(0,1fr);gap:clamp(24px,4vw,60px);align-items:center}
+.hcopy{container-type:inline-size}
+.avail{display:inline-flex;align-items:center;gap:10px;padding:8px 14px;border-radius:999px;background:var(--card);border:1px solid var(--line);font-size:13.5px;font-weight:700;color:var(--mut)}
+.avail i{width:9px;height:9px;border-radius:50%;background:#4ADE80;box-shadow:0 0 0 0 #4ade8088;animation:ping 2s infinite}
+@keyframes ping{70%{box-shadow:0 0 0 9px #4ade8000}100%{box-shadow:0 0 0 0 #4ade8000}}
+.hero h1{font-size:clamp(40px,12.4cqi,112px);font-weight:800;line-height:.9;margin-top:22px}
+.hero h1 span{display:block}
+.hero h1 .o{background:linear-gradient(100deg,#FF6A2B 10%,#FFB08A 60%,#FF6A2B 90%);background-size:200% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:shine 6s linear infinite}
+@keyframes shine{to{background-position:-200% 0}}
+.rot{font:700 clamp(20px,2.1vw,28px)/1.25 Syne;margin-top:22px;color:var(--cream)}
+.rot .w{display:inline-block;color:var(--acc);min-width:1ch}
+.rot .c{display:inline-block;width:3px;height:1em;background:var(--acc);vertical-align:-3px;margin-left:2px;animation:blink 1s steps(1) infinite}
+@keyframes blink{50%{opacity:0}}
+.hero .lead{margin-top:14px}
+.hcta{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.facts{display:flex;flex-wrap:wrap;gap:10px 28px;margin-top:34px;padding-top:22px;border-top:1px solid var(--line)}
+.facts div{display:grid}
+.facts b{font:800 clamp(26px,2.6vw,34px)/1 Syne;color:var(--cream)}
+.facts span{font-size:13.5px;color:var(--mut2);font-weight:600;margin-top:6px}
+.stage3d{position:relative;aspect-ratio:1/1.02;perspective:1400px}
+.orb{position:absolute;inset:8% 6%;border-radius:50%;background:radial-gradient(circle at 35% 30%,#ffb08a,#ff6a2b 45%,#a8380f 75%,transparent 76%);filter:blur(2px);opacity:.9;animation:breathe 8s ease-in-out infinite}
+.orb::after{content:"";position:absolute;inset:-14%;border-radius:50%;border:1px dashed rgba(255,214,190,.25);animation:spin 60s linear infinite}
+@keyframes breathe{50%{transform:scale(1.04)}}
+@keyframes spin{to{transform:rotate(360deg)}}
+.cluster{position:absolute;inset:0;transform-style:preserve-3d;transition:transform .5s var(--ease)}
+.dev{position:absolute;display:block;text-decoration:none;transition:transform .4s var(--ease),filter .3s}
+.dev:hover{filter:brightness(1.06)}
+.dev .tip{position:absolute;left:50%;bottom:-34px;transform:translateX(-50%);white-space:nowrap;font-size:12.5px;font-weight:800;padding:6px 12px;border-radius:999px;background:var(--cream);color:#1d0b03;opacity:0;transition:opacity .2s,transform .2s;pointer-events:none}
+.dev:hover .tip,.dev:focus-visible .tip{opacity:1;transform:translate(-50%,-4px)}
+.d-web{left:2%;top:16%;width:78%;transform:translateZ(20px) rotate(-4deg)}
+.d-p1{right:2%;top:4%;width:30%;transform:translateZ(80px) rotate(6deg)}
+.d-p2{left:28%;top:47%;width:30%;transform:translateZ(120px) rotate(-3deg)}
+.bz{border-radius:12px;overflow:hidden;background:#fff;box-shadow:0 30px 60px -20px #000c,0 0 0 1px #0003}
+.bz .bar{display:flex;align-items:center;gap:6px;padding:8px 10px;background:#F2ECE7}
+.bz .bar i{width:8px;height:8px;border-radius:50%;background:#d6cbc2}
+.bz .bar i:first-child{background:#ff6a5f}.bz .bar i:nth-child(2){background:#ffbd2e}.bz .bar i:nth-child(3){background:#28c840}
+.bz .bar span{margin-left:8px;flex:1;max-width:60%;background:#fff;border-radius:6px;padding:3px 10px;font-size:11px;font-weight:700;color:#8a7a6e;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.pz{position:relative;border-radius:30px;padding:7px;background:linear-gradient(145deg,#3a2a22,#110a06);box-shadow:0 30px 60px -18px #000d,inset 0 0 0 1px #ffffff14}
+.pz img{border-radius:24px;width:100%}
+.pz::before{content:"";position:absolute;top:12px;left:50%;transform:translateX(-50%);width:30%;height:10px;border-radius:10px;background:#0b0604;z-index:5}
+@media (prefers-reduced-motion:no-preference){.flt{animation:flt 7s ease-in-out infinite}.d-p1 .flt{animation-delay:-2s}.d-p2 .flt{animation-delay:-4s}}
+@keyframes flt{50%{transform:translateY(-10px)}}
+@media (max-width:900px){.hgrid{grid-template-columns:minmax(0,1fr)}.stage3d{max-width:560px;margin:10px auto 0;width:100%}.hero{min-height:0}}
+
+/* marquee */
+.mq{border-block:1px solid var(--line);overflow:hidden;padding:18px 0;background:rgba(255,106,43,.04)}
+.mq .t{display:flex;width:max-content;animation:mq 38s linear infinite}
+.mq:hover .t{animation-play-state:paused}
+.mq span{font:700 clamp(18px,2vw,26px) Syne;white-space:nowrap;padding:0 22px;color:var(--mut)}
+.mq span:nth-of-type(odd){color:var(--cream)}
+.mq i{color:var(--acc);font-style:normal;align-self:center}
+@keyframes mq{to{transform:translateX(-50%)}}
+
+/* work grid */
+.whead{display:flex;flex-wrap:wrap;align-items:end;justify-content:space-between;gap:20px}
+.filters{display:flex;gap:6px;padding:5px;border-radius:999px;background:var(--card);border:1px solid var(--line)}
+.filters button{min-height:42px;padding:0 18px;border-radius:999px;border:0;background:none;color:var(--mut);font:800 14px Manrope;cursor:pointer;transition:background .2s,color .2s}
+.filters button[aria-pressed=true]{background:var(--cream);color:#1d0b03}
+.bento{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:18px;margin-top:34px}
+.wc{grid-column:span 3;position:relative;display:flex;flex-direction:column;border-radius:28px;overflow:hidden;text-decoration:none;background:var(--bg2);border:1px solid var(--line);transition:transform .45s var(--ease),opacity .35s,border-color .3s}
+.wc.big{grid-column:span 6}
+.wc:hover{border-color:rgba(255,176,138,.4)}
+.wc.dim{opacity:.18;transform:scale(.98)}
+.wc .st{position:relative;aspect-ratio:16/9;overflow:hidden}
+.wc.big .st{aspect-ratio:21/9}
+.wc .st img{position:absolute;transition:transform .7s var(--ease)}
+.wc:hover .st img{transform:translateY(-8px) scale(1.02)}
+.wc .info{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:6px 18px;align-items:end;padding:22px 24px 24px}
+.wc h3{font-size:clamp(26px,3vw,40px);font-weight:800}
+.wc p{color:var(--mut);font-size:15.5px;grid-column:1}
+.wc .tg{display:flex;flex-wrap:wrap;gap:6px;grid-column:1/-1;margin-top:8px}
+.wc .tg span,.chip{font-size:12.5px;font-weight:800;padding:6px 11px;border-radius:999px;background:rgba(255,236,222,.07);border:1px solid var(--line);color:var(--mut)}
+.wc .go{grid-column:2;grid-row:1/3;width:52px;height:52px;border-radius:50%;display:grid;place-items:center;background:var(--cream);color:#1d0b03;font-size:22px;transition:transform .35s var(--ease),background .3s}
+.wc:hover .go{transform:rotate(-45deg);background:var(--acc)}
+.g-rky{background:radial-gradient(120% 120% at 20% 0%,#FFE1CC,#FFB58C 55%,#E8662E)}
+.g-st{background:radial-gradient(120% 120% at 80% 0%,#9CC6FF,#3F7EE8 50%,#163A8E)}
+.g-bu{background:radial-gradient(120% 120% at 50% 0%,#E6DAFF,#9A74F2 50%,#5A2FC2)}
+.cview{position:fixed;left:0;top:0;z-index:90;width:96px;height:96px;margin:-48px 0 0 -48px;border-radius:50%;background:var(--cream);color:#1d0b03;display:grid;place-items:center;font:800 14px Manrope;pointer-events:none;transform:scale(0);transition:transform .3s var(--ease)}
+.cview.on{transform:scale(1)}
+@media (hover:hover) and (pointer:fine){.wc{cursor:none}}
+@media (max-width:820px){.wc,.wc.big{grid-column:span 6}.wc.big .st{aspect-ratio:16/10}}
+
+/* case study */
+.case{position:relative;border-top:1px solid var(--line)}
+.cover{position:relative;border-radius:34px;overflow:hidden;padding:clamp(26px,4vw,56px);color:#1d0b03;isolation:isolate;min-height:clamp(300px,36vw,460px)}
+.cover.dark{color:#fff}
+.cover .num{font:800 14px Manrope;letter-spacing:.08em;text-transform:uppercase;opacity:.75}
+.cover h2{font-size:clamp(48px,8vw,116px);font-weight:800;line-height:.9;margin-top:10px;max-width:9ch}
+.cover .sum{font-size:clamp(16.5px,1.5vw,20px);max-width:28em;margin-top:18px;font-weight:600;opacity:.9;position:relative;z-index:2}
+.cover .art{position:absolute;right:clamp(-40px,-2vw,0px);bottom:-8%;width:44%;display:flex;gap:14px;align-items:flex-end;justify-content:flex-end;z-index:1;pointer-events:none}
+.cover .art .pz{width:38%}
+.cover .art .pz:nth-child(2){transform:translateY(-14%)}
+.cover .art .bz{width:100%}
+@media (max-width:860px){.cover .art{position:relative;right:auto;bottom:auto;width:100%;margin:26px 0 -18%;justify-content:center}.cover .art .pz{width:34%}}
+.meta{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:1px;margin-top:22px;border-radius:22px;overflow:hidden;background:var(--line);border:1px solid var(--line)}
+.meta div{background:var(--bg2);padding:16px 18px}
+.meta dt{font-size:12px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:var(--mut2)}
+.meta dd{margin:6px 0 0;font-weight:700;font-size:15px;line-height:1.45}
+.meta a{color:var(--acc2)}
+@media (max-width:980px){.meta{grid-template-columns:repeat(2,minmax(0,1fr))}.meta div:last-child{grid-column:span 2}}
+@media (max-width:460px){.meta{grid-template-columns:minmax(0,1fr)}.meta div:last-child{grid-column:auto}}
+.cbody{display:grid;grid-template-columns:200px minmax(0,1fr);gap:clamp(24px,4vw,56px);margin-top:clamp(40px,5vw,70px)}
+.toc{position:sticky;top:100px;align-self:start;display:grid;gap:2px}
+.toc p{font-size:12px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:var(--mut2);margin:0 0 10px 14px}
+.toc a{position:relative;padding:9px 14px;border-radius:12px;text-decoration:none;font-weight:700;font-size:14.5px;color:var(--mut2);transition:color .2s,background .2s}
+.toc a::before{content:"";position:absolute;left:0;top:50%;width:3px;height:0;border-radius:3px;background:var(--acc);transform:translateY(-50%);transition:height .3s var(--ease)}
+.toc a.on{color:var(--cream);background:var(--card)}
+.toc a.on::before{height:60%}
+@media (max-width:980px){.cbody{grid-template-columns:minmax(0,1fr)}.toc{display:none}}
+.chap{padding-bottom:clamp(44px,5vw,70px)}
+.chap h3{font-size:clamp(28px,3.4vw,44px);font-weight:800;margin-top:10px}
+.cards3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:26px}
+.cd{padding:22px;border-radius:22px;background:var(--card);border:1px solid var(--line);transition:transform .35s var(--ease),border-color .3s}
+.cd:hover{transform:translateY(-4px);border-color:rgba(255,176,138,.35)}
+.cd .ic{width:44px;height:44px;border-radius:14px;display:grid;place-items:center;background:rgba(255,106,43,.14);color:var(--acc);margin-bottom:16px}
+.cd .ic svg{width:22px;height:22px}
+.cd h4{font-size:19px;font-weight:700}
+.cd p{color:var(--mut);font-size:15px;margin-top:8px}
+@media (max-width:760px){.cards3{grid-template-columns:minmax(0,1fr)}}
+/* process stepper */
+.steps{display:grid;grid-template-columns:repeat(var(--n,5),minmax(0,1fr));margin-top:26px;position:relative}
+.steps::before{content:"";position:absolute;left:22px;right:22px;top:21px;height:2px;background:var(--line)}
+.steps .fill{position:absolute;left:22px;top:21px;height:2px;background:var(--acc);width:calc((100% - 44px) * var(--f,0));transition:width .5s var(--ease)}
+.steps button{position:relative;display:grid;justify-items:start;gap:10px;padding:0 10px 0 0;background:none;border:0;color:var(--mut2);font:inherit;text-align:left;cursor:pointer}
+.steps button i{width:44px;height:44px;border-radius:50%;display:grid;place-items:center;background:var(--bg2);border:2px solid var(--line);font:800 14px Syne;font-style:normal;transition:background .3s,border-color .3s,color .3s;color:var(--mut)}
+.steps button b{font:700 15.5px Manrope;color:var(--mut)}
+.steps button[aria-selected=true] i,.steps button.done i{background:var(--acc);border-color:var(--acc);color:#1d0b03}
+.steps button[aria-selected=true] b{color:var(--cream)}
+.spanel{margin-top:20px;padding:22px 24px;border-radius:22px;background:var(--card);border:1px solid var(--line);min-height:120px;animation:pin .4s var(--ease)}
+@keyframes pin{from{opacity:0;transform:translateY(8px)}}
+.spanel[hidden]{display:none}
+.spanel h4{font-size:20px;font-weight:700}
+.spanel p{color:var(--mut);margin-top:8px;max-width:46em}
+.spanel .out{display:flex;flex-wrap:wrap;gap:6px;margin-top:14px}
+@media (max-width:700px){.steps button b{font-size:12.5px}.steps button i{width:38px;height:38px}.steps::before,.steps .fill{top:18px}}
+/* tabs */
+.tabs{display:inline-flex;flex-wrap:wrap;gap:4px;padding:5px;border-radius:999px;background:var(--card);border:1px solid var(--line);margin-top:22px}
+.tabs button{min-height:42px;padding:0 16px;border-radius:999px;border:0;background:none;color:var(--mut);font:800 14px Manrope;cursor:pointer;transition:background .2s,color .2s}
+.tabs button[aria-selected=true]{background:var(--cream);color:#1d0b03}
+[role=tabpanel]:not(.spanel){animation:pin .45s var(--ease)}
+/* page explorer */
+.explorer{margin-top:18px;border-radius:24px;padding:clamp(14px,2.4vw,30px)}
+.explorer .bz{max-width:980px;margin:0 auto}
+.explorer .scr{position:relative;aspect-ratio:16/10;background:#fff}
+.explorer .scr img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:top;transition:opacity .3s}
+.explorer .scr img.out{opacity:0}
+.ptabs{display:flex;gap:6px;overflow-x:auto;padding:2px 2px 12px;scrollbar-width:none;max-width:980px;margin:0 auto}
+.ptabs::-webkit-scrollbar{display:none}
+.ptabs button{flex:none;min-height:40px;padding:0 14px;border-radius:999px;border:0;background:rgba(255,255,255,.55);color:#4a2412;font:800 13.5px Manrope;cursor:pointer}
+.ptabs button[aria-pressed=true]{background:#1d0b03;color:#fff}
+.pnote{max-width:980px;margin:14px auto 0;font-size:15px;font-weight:700;color:#4a1f0b}
+.duo{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,.42fr);gap:20px;align-items:center;margin-top:18px}
+@media (max-width:700px){.duo{grid-template-columns:minmax(0,1fr)}}
+.ov{margin-top:18px;border-radius:24px;overflow:hidden;background:#1a1a1a;padding:14px}
+.ov img{border-radius:10px;width:100%}
+.decisions{display:grid;gap:10px;margin-top:22px;counter-reset:d}
+.decisions details{border-radius:18px;background:var(--card);border:1px solid var(--line);transition:border-color .3s}
+.decisions details[open]{border-color:rgba(255,176,138,.35)}
+.decisions summary{display:flex;align-items:center;gap:14px;padding:18px 20px;cursor:pointer;list-style:none;font-weight:700;font-size:17px}
+.decisions summary::-webkit-details-marker{display:none}
+.decisions summary::before{counter-increment:d;content:counter(d,decimal-leading-zero);font:800 14px Syne;color:var(--acc)}
+.decisions summary::after{content:"+";margin-left:auto;font-size:22px;color:var(--mut2);transition:transform .3s}
+.decisions details[open] summary::after{transform:rotate(45deg);color:var(--acc)}
+.decisions p{padding:0 20px 20px 52px;color:var(--mut)}
+/* compare slider */
+.cmp{position:relative;margin-top:18px;border-radius:20px;overflow:hidden;user-select:none;-webkit-user-select:none;background:#000}
+.cmp img{width:100%;display:block;pointer-events:none}
+.cmp .top{position:absolute;inset:0;clip-path:inset(0 0 0 var(--x,50%))}
+.cmp .hdl{position:absolute;top:0;bottom:0;left:var(--x,50%);width:3px;margin-left:-1.5px;background:#fff;pointer-events:none}
+.cmp .hdl::after{content:"⟷";position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:48px;height:48px;border-radius:50%;background:#fff;color:#163A8E;display:grid;place-items:center;font-size:20px;font-weight:800;box-shadow:0 6px 20px #0005}
+.cmp .lab{position:absolute;top:14px;padding:6px 12px;border-radius:999px;font-size:12.5px;font-weight:800;background:#000a;color:#fff;pointer-events:none}
+.cmp .lab.l{left:14px}.cmp .lab.r{right:14px}
+.cmp input{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:ew-resize;margin:0}
+.cmp:has(input:focus-visible){outline:3px solid var(--acc);outline-offset:3px}
+/* phone stepper with pins */
+.flowui{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1fr);gap:clamp(20px,4vw,50px);align-items:center;margin-top:18px;padding:clamp(18px,3vw,40px);border-radius:28px}
+.flowui .pz{max-width:290px;margin-inline:auto;width:100%}
+.screen{position:relative;border-radius:24px;overflow:hidden;background:#fff}
+.screen img{width:100%;border-radius:0;transition:opacity .25s}
+.pin{position:absolute;width:30px;height:30px;margin:-15px 0 0 -15px;border-radius:50%;border:0;background:var(--acc);color:#1d0b03;font:800 13px Syne;cursor:pointer;box-shadow:0 0 0 0 #ff6a2b99;animation:pulse 2.2s infinite;z-index:3}
+.pin[aria-pressed=true]{background:#1d0b03;color:#fff;animation:none;box-shadow:0 0 0 4px #ff6a2b}
+@keyframes pulse{70%{box-shadow:0 0 0 12px #ff6a2b00}100%{box-shadow:0 0 0 0 #ff6a2b00}}
+.fside .stepper{display:flex;gap:8px;flex-wrap:wrap}
+.fside .stepper button{min-height:42px;padding:0 14px;border-radius:999px;border:1.5px solid rgba(255,255,255,.35);background:rgba(255,255,255,.08);color:#fff;font:800 13.5px Manrope;cursor:pointer}
+.fside .stepper button[aria-pressed=true]{background:#fff;color:#163A8E;border-color:#fff}
+.fside h4{font-size:clamp(22px,2.4vw,30px);font-weight:800;color:#fff;margin-top:20px}
+.fside .pn{margin-top:12px;padding:16px 18px;border-radius:18px;background:rgba(0,0,0,.25);color:#e8f0ff;min-height:96px}
+.fside .pn b{color:#fff}
+.fside .hint{font-size:13.5px;color:#cfe0ff;margin-top:12px;font-weight:600}
+.navbtns{display:flex;gap:8px;margin-top:16px}
+.navbtns button{width:48px;height:48px;border-radius:50%;border:1.5px solid rgba(255,255,255,.4);background:none;color:#fff;font-size:20px;cursor:pointer}
+.navbtns button:hover{background:#fff;color:#163A8E}
+@media (max-width:760px){.flowui{grid-template-columns:minmax(0,1fr)}.flowui .pz{max-width:250px}}
+.fan{display:flex;justify-content:center;gap:clamp(8px,2vw,22px);margin-top:18px;padding:clamp(24px,3vw,44px) 10px;border-radius:28px;overflow:hidden}
+.fan .pz{width:min(30%,230px);transition:transform .45s var(--ease)}
+.fan .pz:nth-child(1){transform:rotate(-6deg) translateY(16px)}
+.fan .pz:nth-child(3){transform:rotate(6deg) translateY(16px)}
+.fan:hover .pz{transform:none}
+/* flow diagram */
+.flow{margin-top:18px;padding:clamp(16px,2.4vw,28px);border-radius:24px;background:var(--card);border:1px solid var(--line)}
+.ftop{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:8px}
+.nd{display:inline-flex;align-items:center;min-height:36px;padding:0 14px;border-radius:999px;border:1.5px solid var(--line);font-size:13.5px;font-weight:700;color:var(--mut)}
+.nd.s{background:var(--cream);color:#1d0b03;border-color:var(--cream)}
+.arw{color:var(--mut2);font-weight:800}
+.fstem{width:2px;height:22px;background:var(--line);margin:10px auto}
+.fcols{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:10px;border-top:2px solid var(--line);padding-top:16px}
+.fc{display:flex;flex-direction:column;gap:6px}
+.fc button{min-height:44px;border-radius:999px;border:1.5px solid #9A74F2;background:none;color:#cbb8ff;font:800 14px Manrope;cursor:pointer;transition:background .2s,color .2s}
+.fc button[aria-pressed=true]{background:#9A74F2;color:#fff}
+.fc span{font-size:13px;font-weight:600;padding:7px 10px;border-radius:12px;background:rgba(255,255,255,.03);border:1px solid var(--line);text-align:center;color:var(--mut2);transition:all .25s}
+.fc.on span{border-color:#9A74F2;color:var(--cream);background:rgba(154,116,242,.12)}
+.fnote{margin-top:14px;text-align:center;font-size:14px;color:var(--mut2);font-weight:600}
+@media (max-width:760px){.fcols{grid-template-columns:repeat(2,minmax(0,1fr))}.fc:last-child{grid-column:span 2}}
+/* prototype */
+.proto{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,.9fr);gap:clamp(20px,4vw,56px);align-items:center;margin-top:18px;padding:clamp(18px,3vw,44px);border-radius:28px}
+.proto .pz{max-width:300px;margin-inline:auto;width:100%}
+.hot{position:absolute;z-index:4;border:0;background:transparent;cursor:pointer;border-radius:10px;padding:0}
+.hot:focus-visible{outline:3px solid #FF6A2B;outline-offset:0}
+.hints .hot.k{background:rgba(255,106,43,.22);box-shadow:0 0 0 2px #FF6A2B;animation:glow 1.6s ease-in-out infinite}
+@keyframes glow{50%{background:rgba(255,106,43,.06)}}
+.ptxt h4{font-size:clamp(22px,2.4vw,30px);font-weight:800;color:#fff}
+.ptxt .now{margin-top:14px;padding:16px 18px;border-radius:18px;background:rgba(0,0,0,.22);color:#efe8ff;min-height:110px}
+.ptxt .now b{color:#fff}.ptxt .now b:first-child{display:block;margin-bottom:4px}
+.ptxt .tgl{display:inline-flex;align-items:center;gap:10px;margin-top:14px;border:0;background:none;color:#fff;font:800 14px Manrope;cursor:pointer;min-height:44px;padding:0}
+.ptxt .tgl i{position:relative;width:44px;height:26px;border-radius:26px;background:rgba(255,255,255,.3);transition:background .2s}
+.ptxt .tgl i::after{content:"";position:absolute;left:3px;top:3px;width:20px;height:20px;border-radius:50%;background:#fff;transition:transform .2s}
+.ptxt .tgl[aria-pressed=true] i{background:#FF6A2B}.ptxt .tgl[aria-pressed=true] i::after{transform:translateX(18px)}
+.crumbs{display:flex;flex-wrap:wrap;gap:6px;margin-top:14px}
+.crumbs button{min-height:38px;padding:0 12px;border-radius:999px;border:1.5px solid rgba(255,255,255,.3);background:none;color:#fff;font:700 13px Manrope;cursor:pointer}
+.crumbs button[aria-pressed=true]{background:#fff;color:#5A2FC2;border-color:#fff}
+@media (max-width:820px){.proto{grid-template-columns:minmax(0,1fr)}.proto .pz{max-width:260px;grid-row:1}}
+/* palette */
+.pal{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-top:22px}
+.sw{border:0;padding:0;border-radius:20px;overflow:hidden;background:var(--card);box-shadow:inset 0 0 0 1px var(--line);text-align:left;cursor:pointer;color:var(--cream);font:inherit;transition:transform .3s var(--ease)}
+.sw:hover{transform:translateY(-4px)}
+.sw i{display:block;height:92px}
+.sw span{display:flex;justify-content:space-between;gap:8px;padding:12px 14px;font-size:13.5px;font-weight:700}
+.sw em{font-style:normal;color:var(--mut2)}
+@media (max-width:640px){.pal{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.ship{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:22px}
+.ship div{padding:20px;border-radius:20px;background:var(--card);border:1px solid var(--line)}
+.ship b{display:block;font:800 clamp(24px,2.6vw,34px)/1.05 Syne;color:var(--acc2)}
+.ship span{display:block;color:var(--mut);font-size:14.5px;margin-top:8px}
+@media (max-width:700px){.ship{grid-template-columns:minmax(0,1fr)}}
+.next{display:flex;justify-content:space-between;align-items:center;gap:16px;margin-top:22px;padding:22px 26px;border-radius:24px;text-decoration:none;background:var(--card);border:1px solid var(--line);transition:border-color .3s,background .3s}
+.next:hover{border-color:var(--acc);background:rgba(255,106,43,.08)}
+.next small{display:block;font-size:12.5px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:var(--mut2)}
+.next b{font:800 clamp(22px,2.6vw,32px) Syne}
+.next .go{width:52px;height:52px;border-radius:50%;display:grid;place-items:center;background:var(--acc);color:#1d0b03;font-size:22px;flex:none}
+
+/* campaigns */
+.cgrid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));grid-auto-rows:clamp(180px,20vw,260px);gap:14px;margin-top:34px}
+.cc{position:relative;border:0;padding:0;border-radius:22px;overflow:hidden;cursor:zoom-in;background:#2a1a12;text-align:left;color:#fff;font:inherit}
+.cc.t{grid-row:span 2}
+.cc.w{grid-column:span 2}
+.cc img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .8s var(--ease)}
+.cc:hover img{transform:scale(1.06)}
+.cc .cap{position:absolute;left:0;right:0;bottom:0;padding:44px 18px 16px;background:linear-gradient(transparent,#000d)}
+.cc .cap b{display:block;font-size:16px}
+.cc .cap span{display:block;font-size:13px;color:#ffd9c4;margin-top:2px}
+.cc .res{position:absolute;top:12px;left:12px;padding:7px 12px;border-radius:999px;background:var(--acc);color:#1d0b03;font-size:12.5px;font-weight:800;transform:translateY(-8px);opacity:0;transition:all .35s var(--ease)}
+.cc:hover .res,.cc:focus-visible .res{transform:none;opacity:1}
+@media (hover:none){.cc .res{transform:none;opacity:1}}
+@media (max-width:820px){.cgrid{grid-template-columns:repeat(2,minmax(0,1fr));grid-auto-rows:clamp(150px,42vw,260px)}}
+dialog.lb{border:0;padding:0;background:transparent;max-width:min(1000px,94vw);width:100%;color:var(--cream)}
+dialog.lb::backdrop{background:rgba(10,5,2,.86);backdrop-filter:blur(6px)}
+.lbin{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);border-radius:26px;overflow:hidden;background:var(--bg2);border:1px solid var(--line)}
+.lbin img{width:100%;height:100%;max-height:80vh;object-fit:contain;background:#000}
+.lbtx{padding:28px;display:flex;flex-direction:column;gap:12px}
+.lbtx h4{font-size:28px;font-weight:800}
+.lbtx p{color:var(--mut)}
+.lbtx .r{color:var(--acc2);font-weight:800}
+.lbx{margin-top:auto;display:flex;gap:8px}
+.lbx button{min-height:46px;padding:0 18px;border-radius:999px;border:1.5px solid var(--line);background:none;color:var(--cream);font:800 14px Manrope;cursor:pointer}
+.lbx button:hover{border-color:var(--acc)}
+@media (max-width:700px){.lbin{grid-template-columns:minmax(0,1fr)}.lbin img{max-height:50vh}}
+/* motion */
+.mgrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:34px}
+.mv{margin:0;border-radius:24px;overflow:hidden;background:var(--bg2);border:1px solid var(--line)}
+.mv .vb{position:relative;aspect-ratio:4/5;background:#000}
+.mv video,.mv .vb>img{width:100%;height:100%;object-fit:cover;display:block}
+.mv .pl{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:70px;height:70px;border-radius:50%;border:0;background:rgba(255,241,230,.92);color:#1d0b03;font-size:22px;cursor:pointer;transition:transform .3s var(--ease),opacity .3s}
+.mv .pl:hover{transform:translate(-50%,-50%) scale(1.08)}
+.mv.playing .pl{opacity:0}
+.mv.playing:hover .pl,.mv.playing .pl:focus-visible{opacity:1}
+.mv figcaption{padding:16px 18px 18px;color:var(--mut);font-size:14.5px}
+.mv b{display:block;color:var(--cream);font-size:16.5px}
+@media (max-width:860px){.mgrid{grid-template-columns:minmax(0,1fr)}}
+/* experience */
+.xp .h2{font-size:clamp(36px,4.4vw,60px)}
+.xp{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:clamp(24px,5vw,70px);align-items:start}
+.tl{display:grid;gap:12px}
+.role{display:grid;grid-template-columns:auto minmax(0,1fr);gap:4px 18px;padding:22px;border-radius:22px;background:var(--card);border:1px solid var(--line);transition:border-color .3s,transform .3s var(--ease)}
+.role:hover{border-color:rgba(255,176,138,.35);transform:translateX(4px)}
+.role .y{grid-row:span 3;font:800 13px Manrope;color:var(--acc2);padding-top:5px;min-width:96px}
+.role h4{font-size:21px;font-weight:700}
+.role p{color:var(--mut);font-size:15px}
+.role .now{display:inline-flex;align-items:center;gap:6px;font:800 12px Manrope;color:#4ADE80;margin-left:8px;vertical-align:3px;letter-spacing:0}
+.caps{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}
+.caps span{padding:9px 14px;border-radius:999px;border:1px solid var(--line);font-weight:700;font-size:14px;color:var(--mut);transition:all .25s}
+.caps span:hover{border-color:var(--acc);color:var(--cream);background:rgba(255,106,43,.1)}
+@media (max-width:860px){.xp{grid-template-columns:minmax(0,1fr)}}
+@media (max-width:460px){.role{grid-template-columns:minmax(0,1fr)}.role .y{grid-row:auto}}
+/* contact */
+.contact{position:relative;overflow:hidden;border-radius:40px;margin:0 max(2vw,10px) 20px;padding:clamp(56px,8vw,120px) max(4vw,22px);background:radial-gradient(120% 140% at 100% 0%,#FFB08A,#FF6A2B 45%,#B8401A);color:#1d0b03;text-align:center}
+.contact h2{font-size:clamp(44px,8.4vw,128px);font-weight:800;line-height:.9;max-width:12ch;margin:14px auto 0}
+.contact p{font-size:clamp(17px,1.6vw,21px);font-weight:600;max-width:30em;margin:18px auto 0}
+.contact .eyebrow{color:#1d0b03}.contact .eyebrow::before{background:#1d0b03}
+.mail{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:12px 16px;margin-top:30px}
+.mail a.big{font:800 clamp(20px,3vw,40px)/1.15 Syne;color:#1d0b03;text-decoration:none;border-bottom:3px solid #1d0b03;overflow-wrap:anywhere}
+.mail button{min-height:50px;padding:0 20px;border-radius:999px;border:0;background:#1d0b03;color:#fff;font:800 14.5px Manrope;cursor:pointer}
+.toast{position:fixed;left:50%;bottom:24px;z-index:200;transform:translate(-50%,30px);opacity:0;padding:12px 18px;border-radius:999px;background:var(--cream);color:#1d0b03;font-weight:800;font-size:14.5px;transition:all .3s var(--ease);pointer-events:none;max-width:90vw;text-align:center}
+.toast.on{transform:translate(-50%,0);opacity:1}
+footer{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;padding:20px max(4vw,18px) 34px;font-size:14px;color:var(--mut2)}
+footer a{color:var(--mut);text-decoration:none;font-weight:700}
+footer a:hover{color:var(--cream)}
+[data-email-only][hidden]{display:none!important}
+
+/* reveal */
+@media (prefers-reduced-motion:no-preference){
+ .js .rv{opacity:0;transform:translateY(28px);transition:opacity .9s var(--ease) var(--d,0s),transform .9s var(--ease) var(--d,0s)}
+ .js .rv.vis{opacity:1;transform:none}
+ .js .hero h1 span{animation:rise 1s var(--ease) both}.js .hero h1 span+span{animation-delay:.12s}
+ .js .hero .ani{animation:rise .9s .3s var(--ease) both}
+ .js .stage3d{animation:pop 1.1s .2s var(--ease) both}
+ @keyframes rise{from{opacity:0;transform:translateY(40px)}to{opacity:1;transform:none}}
+ @keyframes pop{from{opacity:0;transform:scale(.9)}to{opacity:1;transform:none}}
+}
+/* ===== v4: hero deck of three landscape windows ===== */
+@media (min-width:901px){.hgrid{grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr)}.deck{width:calc(100% + max(3vw,16px));margin-right:calc(-1 * max(3vw,16px))}}
+.facts{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:10px 28px}
+@media (max-width:420px){.facts{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.deck{position:relative;padding-top:4%}
+.deck .orb{inset:4% 4% 14% 10%}
+.dks{position:relative;aspect-ratio:16/12.6;transition:transform .5s var(--ease);transform-style:preserve-3d}
+.dk{position:absolute;left:0;bottom:0;width:84%;display:block;text-decoration:none;transform-origin:50% 0;transition:transform .9s var(--ease),filter .7s,opacity .7s;will-change:transform}
+.dk[data-p="0"]{z-index:3;transform:none}
+.dk[data-p="1"]{z-index:2;transform:translate(10%,-17%) scale(.94);filter:brightness(.62) saturate(.85)}
+.dk[data-p="2"]{z-index:1;transform:translate(19%,-33%) scale(.88);filter:brightness(.42) saturate(.7)}
+.dk[data-p="1"]:hover{filter:brightness(.8)}.dk[data-p="2"]:hover{filter:brightness(.6)}
+.dk[data-p="0"] .win{box-shadow:0 40px 80px -24px #000e,0 0 0 1px #ffffff1c,0 0 60px -10px #ff6a2b55}
+.win{border-radius:14px;overflow:hidden;background:#fff;box-shadow:0 30px 60px -20px #000c,0 0 0 1px #0003}
+.win .bar{display:flex;align-items:center;gap:6px;padding:9px 12px;background:#F2ECE7}
+.win .bar i{width:9px;height:9px;border-radius:50%;background:#ff6a5f;flex:none}
+.win .bar i:nth-child(2){background:#ffbd2e}.win .bar i:nth-child(3){background:#28c840}
+.win .bar span{margin-left:8px;flex:1;background:#fff;border-radius:6px;padding:3px 10px;font-size:11.5px;font-weight:700;color:#8a7a6e;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.win .bar em{font-style:normal;font-size:11px;font-weight:800;color:#1d0b03;background:#FFD9C4;border-radius:999px;padding:3px 9px;white-space:nowrap}
+.vp{position:relative;aspect-ratio:16/10;overflow:hidden;background:#fff}
+.vp>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:top center}
+.vst .cy{opacity:0;transition:opacity .9s var(--ease)}
+.vst .cy.on{opacity:1}
+.vbu{display:flex;align-items:center;justify-content:center;gap:5%;background:radial-gradient(120% 90% at 50% 0%,#8B6CF5,#5B3FD6 55%,#2E1A86)}
+.vbu .ph{height:86%;aspect-ratio:449/974;border-radius:14px;overflow:hidden;background:#fff;box-shadow:0 18px 34px -12px #12064a,0 0 0 4px #1b0f45}
+.vbu .ph img{width:100%;height:100%;object-fit:cover;object-position:top}
+@media (prefers-reduced-motion:no-preference){.vbu .ph{animation:flt 6s ease-in-out infinite}.vbu .ph:nth-child(2){animation-delay:-2s;margin-top:-4%}.vbu .ph:nth-child(3){animation-delay:-4s}}
+.dkn{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin-top:22px;position:relative;z-index:4}
+.dkn button{position:relative;overflow:hidden;display:grid;gap:2px;text-align:left;padding:11px 14px 13px;border-radius:16px;border:1px solid var(--line);background:var(--card);color:var(--mut);font:inherit;cursor:pointer;transition:background .3s,border-color .3s,color .3s}
+.dkn b{font:700 14.5px Manrope;color:inherit}
+.dkn small{font-size:12.5px;font-weight:800;color:var(--acc2)}
+.dkn button[aria-pressed=true]{background:rgba(255,106,43,.12);border-color:rgba(255,106,43,.5);color:var(--cream)}
+.dkn i{position:absolute;left:0;bottom:0;height:3px;width:0;background:var(--acc)}
+.dkn button[aria-pressed=true] i{width:100%}
+.deck.play .dkn button[aria-pressed=true] i{animation:dkp var(--dur,5200ms) linear forwards}
+.deck.hold .dkn button[aria-pressed=true] i{animation-play-state:paused}
+@keyframes dkp{from{width:0}to{width:100%}}
+@media (max-width:900px){.deck{max-width:620px;margin:16px auto 0;width:100%}}
+@media (max-width:520px){.dkn button{padding:9px 10px 11px}.dkn b{font-size:12.5px}.dkn small{font-size:11px}.win .bar em{display:none}}
+
+/* ===== results ===== */
+.wc .tg .rt{background:rgba(255,106,43,.16);border-color:rgba(255,106,43,.45);color:var(--acc2)}
+.res{margin-top:22px;padding:clamp(22px,3vw,34px);border-radius:26px;background:linear-gradient(135deg,rgba(255,106,43,.16),rgba(255,106,43,.03) 60%);border:1px solid rgba(255,106,43,.35);position:relative;overflow:hidden}
+.res::after{content:"";position:absolute;right:-60px;top:-60px;width:220px;height:220px;border-radius:50%;background:radial-gradient(#ff6a2b55,transparent 70%);pointer-events:none}
+.rtop{display:flex;flex-wrap:wrap;align-items:center;gap:10px;justify-content:space-between}
+.rk{font-size:12.5px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:#1d0b03;background:var(--acc);border-radius:999px;padding:5px 11px}
+.stores{display:flex;gap:6px}.stores span{font-size:12.5px;font-weight:800;padding:5px 11px;border-radius:999px;border:1px solid var(--line);color:var(--cream);background:rgba(255,236,222,.06)}
+.rn{display:block;margin-top:14px;font:800 clamp(52px,7.4vw,96px)/.95 Syne;letter-spacing:-.03em;color:var(--cream)}
+.rn em{display:block;font-style:normal;font-size:clamp(22px,2.4vw,30px);letter-spacing:-.01em;color:var(--acc2);margin-top:6px}
+.res p{color:var(--mut);font-size:clamp(16px,1.4vw,19px);margin-top:8px;max-width:34em}
+.tl{margin-top:22px}
+.tl>i{display:block;height:6px;border-radius:6px;background:rgba(255,236,222,.1);position:relative;overflow:hidden}
+.tl>i::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,var(--acc),var(--acc2));transform-origin:left;transform:scaleX(0);transition:transform 1.6s var(--ease) .3s}
+.res.vis .tl>i::after,html:not(.js) .tl>i::after{transform:scaleX(1)}
+.tl>div{display:flex;justify-content:space-between;margin-top:8px;font-size:12.5px;font-weight:700;color:var(--mut2)}
+.shiph{font-size:18px;font-weight:700;margin-top:30px;color:var(--mut)}
+.shiph+.ship{margin-top:12px}
+
+/* ===== process tour ===== */
+.tour .tbar{display:flex;justify-content:flex-end;margin-top:-6px}
+.tplay{display:inline-flex;align-items:center;gap:8px;min-height:38px;padding:0 14px;border-radius:999px;border:1px solid var(--line);background:var(--card);color:var(--mut);font:800 13px Manrope;cursor:pointer}
+.tplay .ic{width:10px;height:12px;border-left:3px solid currentColor;border-right:3px solid currentColor}
+.tplay[aria-pressed=false] .ic{width:0;height:0;border:0;border-left:10px solid currentColor;border-top:6px solid transparent;border-bottom:6px solid transparent}
+.steps button::after{content:"";position:absolute;left:0;top:50px;height:3px;width:0;border-radius:3px;background:var(--acc)}
+.tour.play .steps button[aria-selected=true]::after{animation:dkp var(--td,6500ms) linear forwards;max-width:44px}
+.tour.hold .steps button[aria-selected=true]::after{animation-play-state:paused}
+.spanel{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(18px,3vw,34px);align-items:center;padding:clamp(18px,2.4vw,28px)}
+@media (max-width:760px){.spanel{grid-template-columns:minmax(0,1fr)}}
+.stx{animation:pin .5s var(--ease) both}
+.svis{margin:0;position:relative}
+.svis figcaption{margin-top:10px;font-size:12.5px;font-weight:700;color:var(--mut2)}
+.mini{position:relative;border-radius:12px;overflow:hidden;background:#fff;box-shadow:0 22px 44px -18px #000c;aspect-ratio:16/10;animation:pop .6s var(--ease) both}
+.mini.wide{aspect-ratio:772/350}
+.mini>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:top}
+@keyframes pop{from{opacity:0;transform:translateY(16px) scale(.97)}to{opacity:1;transform:none}}
+.smap{display:grid;justify-items:center;gap:16px;padding:18px 10px;border-radius:16px;background:rgba(255,236,222,.04);border:1px dashed var(--line)}
+.smap .n{display:inline-block;font-size:12.5px;font-weight:700;padding:6px 10px;border-radius:9px;background:var(--bg2);border:1px solid var(--line);color:var(--cream);opacity:0;animation:pop .45s var(--ease) forwards}
+.smap .root{background:var(--acc);color:#1d0b03;border-color:var(--acc);font-weight:800}
+.smap .br{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;width:100%;position:relative;padding-top:16px}
+.smap .br::before{content:"";position:absolute;top:0;left:12%;right:12%;height:2px;background:var(--acc);transform-origin:center;animation:grow .6s var(--ease) .25s both}
+@keyframes grow{from{transform:scaleX(0)}}
+.smap .br>div{display:grid;gap:6px;justify-items:center;align-content:start;position:relative}
+.smap .br>div::before{content:"";position:absolute;top:-16px;left:50%;width:2px;height:16px;background:var(--acc)}
+.smap .g{background:rgba(255,106,43,.14);border-color:rgba(255,106,43,.45);color:var(--acc2);font-weight:800}
+.smap .br>div:nth-child(1) .n{animation-delay:.35s}.smap .br>div:nth-child(2) .n{animation-delay:.5s}.smap .br>div:nth-child(3) .n{animation-delay:.65s}.smap .br>div:nth-child(4) .n{animation-delay:.8s}
+.smap .br>div .n+.n{animation-delay:1s}
+.smap figcaption{justify-self:start}
+@media (max-width:520px){.smap .br{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:22px}.smap .br::before{display:none}}
+.sord .mini>img{filter:grayscale(1) contrast(.9);animation:tocol 2.6s ease 1.6s forwards}
+@keyframes tocol{to{filter:none}}
+.mk{position:absolute;translate:-50% -50%;display:inline-flex;align-items:center;gap:6px;white-space:nowrap;font-size:11.5px;font-weight:800;padding:4px 9px 4px 4px;border-radius:999px;background:#1d0b03;color:#fff;box-shadow:0 6px 16px #0006;opacity:0;animation:pop .4s var(--ease) forwards}
+.mk i{width:18px;height:18px;border-radius:50%;background:var(--acc);color:#1d0b03;display:grid;place-items:center;font-style:normal;font-size:11px}
+.mk:nth-of-type(1){animation-delay:.3s}.mk:nth-of-type(2){animation-delay:.6s}.mk:nth-of-type(3){animation-delay:.9s}.mk:nth-of-type(4){animation-delay:1.2s}
+.cyc>img{opacity:0;transition:opacity .7s}.cyc>img.on{opacity:1}
+.sresp{display:grid;grid-template-columns:minmax(0,1fr) 26%;gap:12px;align-items:end}
+.sresp figcaption{grid-column:1/-1}
+.mph{border-radius:16px;padding:4px;background:#1d0b03;box-shadow:0 18px 30px -12px #000c;aspect-ratio:9/18;overflow:hidden;animation:slin .7s var(--ease) .3s both}
+.mph img{width:100%;height:100%;object-fit:cover;object-position:top;border-radius:12px}
+@keyframes slin{from{opacity:0;transform:translateX(30px) rotate(6deg)}}
+.scan{position:absolute;top:0;bottom:0;width:18%;background:linear-gradient(90deg,transparent,rgba(255,106,43,.35),transparent);animation:scan 2.8s ease-in-out .4s infinite}
+@keyframes scan{from{left:-20%}to{left:100%}}
+@media (prefers-reduced-motion:reduce){.smap .n,.mk{opacity:1}}
+@media (max-width:560px){.steps button:not([aria-selected=true]) b{visibility:hidden}.steps button b{white-space:nowrap}.steps button:last-child[aria-selected=true] b{justify-self:end;margin-right:-4px}}
+
+/* ===== Styke states ===== */
+.svc{display:flex;flex-wrap:wrap;gap:6px;margin-top:22px;padding:5px;border-radius:999px;background:var(--card);border:1px solid var(--line);width:fit-content;max-width:100%}
+.svc button{min-height:42px;padding:0 16px;border-radius:999px;border:0;background:none;color:var(--mut);font:800 14px Manrope;cursor:pointer;transition:background .2s,color .2s}
+.svc button[aria-pressed=true]{background:#1A3C94;color:#fff}
+.cmp{box-shadow:0 30px 60px -24px #000e,0 0 0 1px #ffffff14}
+.cmp img{transition:opacity .25s}
+.cmp.sw8 img{opacity:.4}
+.sthumbs{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:8px;margin-top:12px;align-items:center}
+.sthumbs img{border-radius:8px;aspect-ratio:716/462;object-fit:cover;opacity:.55;transition:opacity .3s,transform .3s}
+.sthumbs img.on{opacity:1;outline:2px solid var(--acc);outline-offset:2px}
+.sthumbs span{grid-column:1/-1;font-size:12.5px;font-weight:700;color:var(--mut2)}
+@media (max-width:600px){.sthumbs{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.subh{font-size:clamp(22px,2.4vw,30px);font-weight:700;margin-top:clamp(40px,5vw,60px)}
+.galw{position:relative;margin-top:18px}
+.gal{display:grid;grid-auto-flow:column;grid-auto-columns:clamp(190px,24%,250px);gap:18px;overflow-x:auto;scroll-snap-type:x mandatory;padding:20px 4px 18px;scrollbar-width:thin;scrollbar-color:var(--acc) transparent}
+.gal figure{margin:0;scroll-snap-align:start;transition:transform .45s var(--ease)}
+.gal figure:hover{transform:translateY(-8px)}
+.gal .pz{padding:6px;border-radius:28px}
+.gal .pz img{border-radius:22px}
+.gal figcaption{margin-top:12px;font-size:14px;color:var(--mut)}
+.gal figcaption b{display:block;font:700 16px Manrope;color:var(--cream);margin-bottom:2px}
+.galb{display:flex;gap:8px;justify-content:flex-end;margin-top:4px}
+.galb button{width:46px;height:46px;border-radius:50%;border:1px solid var(--line);background:var(--card);color:var(--cream);font-size:18px;cursor:pointer}
+.galb button:hover{background:var(--acc);color:#1d0b03}
+.fan .pz{width:min(30%,250px)}
+
+/* ===== v6: interaction layer ===== */
+.cview{display:none!important}
+/* cursor follower (fine pointers only, added by JS) */
+.cur{position:fixed;left:0;top:0;z-index:300;pointer-events:none;width:0;height:0}
+.cur .r{position:absolute;left:0;top:0;width:38px;height:38px;margin:-19px 0 0 -19px;border-radius:999px;border:1.5px solid rgba(255,241,230,.55);display:grid;place-items:center;overflow:hidden;white-space:nowrap;font:800 13px/1 Manrope,sans-serif;color:#1d0b03;transition:width .35s var(--ease),height .35s var(--ease),margin .35s var(--ease),background .3s,border-color .3s,opacity .3s}
+.cur .r b{opacity:0;transform:scale(.6);transition:opacity .2s,transform .3s var(--ease);font-weight:800;display:inline-flex;align-items:center;gap:6px}
+.cur .d{position:absolute;left:0;top:0;width:6px;height:6px;margin:-3px 0 0 -3px;border-radius:50%;background:var(--acc);transition:opacity .2s,transform .3s var(--ease)}
+.cur.hov .r{width:56px;height:56px;margin:-28px 0 0 -28px;background:rgba(255,106,43,.14);border-color:var(--acc)}
+.cur.lab .r{width:var(--w,110px);height:44px;margin:-22px 0 0 calc(var(--w,110px)/-2);background:var(--cream);border-color:var(--cream);box-shadow:0 14px 40px -10px rgba(0,0,0,.6)}
+.cur.lab .r b{opacity:1;transform:none}
+.cur.lab .d,.cur.hov .d{transform:scale(0)}
+.cur.down .r{transform:scale(.85)}
+.cur.off .r,.cur.off .d{opacity:0}
+
+/* tilt + glare */
+.tilt{transform-style:preserve-3d;will-change:transform}
+.glare{position:absolute;inset:0;border-radius:inherit;pointer-events:none;z-index:5;background:radial-gradient(520px circle at var(--gx,50%) var(--gy,50%),rgba(255,236,222,.22),transparent 42%);opacity:0;transition:opacity .35s;mix-blend-mode:soft-light}
+.tilt:hover .glare{opacity:1}
+
+/* spotlight on cards */
+.sp{position:relative;isolation:isolate}
+.sp::before{content:"";position:absolute;inset:-1px;border-radius:inherit;pointer-events:none;z-index:-1;background:radial-gradient(340px circle at var(--mx,50%) var(--my,50%),rgba(255,106,43,.18),transparent 46%);opacity:0;transition:opacity .35s}
+.sp:hover::before{opacity:1}
+
+/* headings rise word by word */
+.sr .wd{display:inline-block;overflow:hidden;vertical-align:top;padding:0 .02em .16em;margin:0 -.02em -.16em}
+.sr .wd>span{display:inline-block;transform:translateY(110%) rotate(4deg);transform-origin:0 100%;transition:transform 1s var(--ease) calc(var(--i,0)*60ms)}
+.sr.in .wd>span{transform:none}
+
+/* hero name: springy letters */
+.hero h1 .ch{display:inline-block;transition:transform .55s cubic-bezier(.3,1.9,.45,1),color .3s;cursor:default}
+.hero h1 .ch:hover{transform:translateY(-16%) rotate(-7deg) scale(1.06);color:var(--acc2)}
+.hero h1 .o .ch:hover{color:var(--cream)}
+.js .hero h1 .ch,.js .hero h1 .sp-gap{animation:none}
+.js .hero h1.wave .ch{animation:chw .9s cubic-bezier(.3,1.6,.45,1) calc(var(--i)*38ms) both}
+@keyframes chw{0%,100%{transform:none}40%{transform:translateY(-22%) rotate(-6deg)}}
+.hero h1 .sp-gap{display:inline-block;width:.25em}
+
+/* scroll parallax (translate property so it never fights hover transforms) */
+.wc .st img{translate:0 calc(var(--py,0px)*var(--k,1))}
+.wc .st img:nth-child(2){--k:1.7}.wc .st img:nth-child(3){--k:2.4}
+.wc:hover .st img:first-child{rotate:-2.5deg}
+.wc:hover .st img:last-child:not(:first-child){rotate:2.5deg}
+.wc .st img{transition:transform .7s var(--ease),rotate .7s var(--ease)}
+.cover .art{translate:0 var(--py,0px)}
+.deck{scale:var(--hs,1);translate:0 var(--hy,0px);transform-origin:50% 0}
+
+/* marquee driven by scroll speed */
+.mq.mqjs .t{animation:none}
+.mq.mqjs span{display:inline-block;transform:skewX(var(--sk,0deg));transition:color .3s}
+.mq.mqjs span:hover{color:var(--acc)}
+
+/* experience timeline fills as you read (and stays clear of the results bar styles) */
+.xp .tl{margin-top:0}
+.xp .tl>.role{display:grid;justify-content:normal;margin-top:0;font-size:inherit;font-weight:inherit;color:inherit}
+.xp .tl{position:relative;padding-left:30px}
+.xp .tl::before,.xp .tl::after{content:"";position:absolute;left:9px;top:10px;bottom:10px;width:2px;border-radius:2px;background:var(--line)}
+.xp .tl::after{background:linear-gradient(var(--acc2),var(--acc));transform-origin:top;transform:scaleY(var(--fill,0))}
+.xp .role{position:relative}
+.xp .role::before{content:"";position:absolute;left:-27px;top:28px;width:12px;height:12px;border-radius:50%;background:var(--bg);border:2px solid rgba(255,214,190,.3);z-index:1;transition:all .4s var(--ease)}
+.xp .role.lit::before{background:var(--acc);border-color:var(--acc);box-shadow:0 0 0 6px rgba(255,106,43,.18),0 0 18px var(--acc)}
+
+/* "try it" hints */
+.try{display:inline-flex;align-items:center;gap:7px;margin-left:12px;padding:5px 11px 5px 8px;border-radius:999px;border:1px solid rgba(255,106,43,.45);background:rgba(255,106,43,.1);color:var(--acc2);font:800 12px/1 Manrope,sans-serif;letter-spacing:0;text-transform:none;vertical-align:middle;white-space:nowrap}
+.try svg{width:15px;height:15px;flex:none;animation:tap 1.8s var(--ease) infinite;transform-origin:50% 80%}
+@keyframes tap{0%,60%,100%{transform:none}30%{transform:translateY(2px) scale(.86)}}
+@media (max-width:560px){.try{margin:8px 0 0;display:flex;width:max-content}}
+
+/* tap burst */
+.burst{position:fixed;z-index:310;pointer-events:none;width:12px;height:12px;margin:-6px 0 0 -6px;border-radius:50%;border:2px solid var(--acc);animation:burst .6s var(--ease) forwards}
+.burst i{position:absolute;left:50%;top:50%;width:5px;height:5px;margin:-2.5px;border-radius:50%;background:var(--acc2);animation:spark .6s var(--ease) forwards;--a:0deg}
+@keyframes burst{to{transform:scale(5);opacity:0;border-width:.5px}}
+@keyframes spark{from{transform:rotate(var(--a)) translateY(0)}to{transform:rotate(var(--a)) translateY(-26px) scale(.2);opacity:0}}
+
+/* back to top with progress ring */
+.btt{position:fixed;right:22px;bottom:22px;z-index:120;width:52px;height:52px;border-radius:50%;border:0;padding:0;background:rgba(26,15,9,.82);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);color:var(--cream);display:grid;place-items:center;cursor:pointer;box-shadow:0 14px 34px -12px #000;opacity:0;transform:translateY(16px) scale(.9);pointer-events:none;transition:opacity .35s,transform .35s var(--ease),background .3s}
+.btt.on{opacity:1;transform:none;pointer-events:auto}
+.btt:hover{background:var(--acc);color:#1d0b03}
+.btt svg{position:absolute;inset:0;width:100%;height:100%;transform:rotate(-90deg)}
+.btt circle{fill:none;stroke-width:2.5}
+.btt .bg{stroke:rgba(255,214,190,.15)}
+.btt .fg{stroke:var(--acc);stroke-linecap:round;stroke-dasharray:150.8;stroke-dashoffset:calc(150.8*(1 - var(--p,0)))}
+.btt:hover .fg{stroke:#1d0b03}
+.btt b{position:relative;font-size:18px}
+@media (max-width:560px){.btt{right:14px;bottom:14px;width:46px;height:46px}}
+
+/* palettes open up under the pointer */
+@media (hover:hover) and (min-width:700px){
+ .pal{display:flex}
+ .pal .sw{flex:1 1 0;transition:flex .55s var(--ease),transform .35s var(--ease)}
+ .pal .sw:hover{flex:1.9 1 0}
+ .pal .sw i{transition:height .45s var(--ease)}
+ .pal .sw:hover i{height:118px}
+}
+
+/* touch: cards respond to a press */
+@media (hover:none){.wc:active,.cc:active,.cd:active,.sw:active,.role:active{scale:.985;transition:scale .15s}}
+
+@media (prefers-reduced-motion:reduce){.try svg{animation:none}.sr .wd>span{transform:none}}
+
+/* nothing may push the page sideways on a phone (the hero ring used to) */
+body{overflow-x:hidden;overflow-x:clip}
+@media (max-width:900px){.hero{overflow-x:clip}.deck .orb::after{inset:-4%}}
+
+/* ===== "What shipped" cards: text always fits its box ===== */
+.ship{align-items:stretch}
+.ship>div{position:relative;container-type:inline-size;display:flex;flex-direction:column;gap:12px;padding:22px 22px 24px;border-radius:22px;overflow:hidden;
+ background:linear-gradient(165deg,rgba(255,106,43,.13),rgba(255,236,222,.035) 52%);border:1px solid var(--line);transition:transform .35s var(--ease),border-color .3s}
+.ship>div:hover{transform:translateY(-4px);border-color:rgba(255,176,138,.4)}
+.ship>div::after{content:"";position:absolute;left:22px;right:22px;top:0;height:2px;border-radius:2px;background:linear-gradient(90deg,var(--acc),transparent);opacity:.8}
+.ship .si{width:44px;height:44px;border-radius:14px;display:grid;place-items:center;background:rgba(255,106,43,.15);color:var(--acc);flex:none}
+.ship .si svg{width:22px;height:22px}
+.ship b{font:800 clamp(20px,2vw,28px)/1.08 Syne;font-size:clamp(19px,10.5cqi,30px);color:var(--cream);white-space:normal;overflow-wrap:break-word;margin-top:6px;letter-spacing:-.01em}
+.ship b em{font-style:normal;color:var(--acc)}
+.ship span{margin-top:0;color:var(--mut);font-size:14.5px;line-height:1.5}
+@media (max-width:700px){.ship>div{display:grid;grid-template-columns:auto minmax(0,1fr);column-gap:16px;row-gap:4px;align-items:center}
+ .ship .si{grid-row:span 2}.ship b{margin-top:0;font-size:clamp(20px,7cqi,26px)}}
+
+</style>
+</head>
+<body data-email="adesanmiadedayo98@gmail.com">
+<a class="skip" href="#main">Skip to content</a>
+<nav class="nav" aria-label="Main">
+ <a class="logo" href="#top" aria-label="Adedayo Adesanmi, back to top"><b>AA</b><span>Adedayo</span></a>
+ <div class="links"><a href="#work">Work</a><a href="#rky">RKY</a><a href="#styke">Styke</a><a href="#budget">Budget app</a><a href="#campaigns">Campaigns</a><a href="#experience">Experience</a></div>
+ <a class="btn or cta" href="mailto:adesanmiadedayo98@gmail.com">Let's talk <span class="ar">→</span></a>
+ <button class="mb" id="mb" type="button" aria-expanded="false" aria-controls="mm">Menu</button>
+ <i class="prog" aria-hidden="true"></i>
+</nav>
+<div class="mm" id="mm" hidden><a href="#work">Work</a><a href="#rky">RKY Careers</a><a href="#styke">Styke</a><a href="#budget">Budgeting app</a><a href="#campaigns">Campaigns</a><a href="#motion">Motion</a><a href="#experience">Experience</a><a href="mailto:adesanmiadedayo98@gmail.com">Let's talk</a></div>
+
+<main id="main">
+<header class="hero wrap" id="top">
+ <div class="hgrid">
+  <div class="hcopy">
+   <span class="avail ani"><i aria-hidden="true"></i>Design lead · Lagos · open to product roles</span>
+   <h1><span>Adedayo</span><span class="o">Adesanmi</span></h1>
+   <p class="rot ani">I design <span class="w" id="rw">websites</span><span class="c" aria-hidden="true"></span><br>that people find easy to use.</p>
+   <p class="lead ani">From the first user flow and wireframes to tested interfaces and the files developers build from. I also lead brand campaigns, so a product and its launch can come from the same hands.</p>
+   <div class="hcta ani"><a class="btn or" href="#work">Explore the case studies <span class="ar">↓</span></a><a class="btn" href="mailto:adesanmiadedayo98@gmail.com">Let's talk</a></div>
+   <div class="facts ani">
+    <div><b data-count="3">3</b><span>products shipped</span></div>
+    <div><b data-count="10">10</b><span>designers I lead as Design Lead</span></div>
+    <div><b>Bronze</b><span>Pitcher Awards 2025</span></div>
+   </div>
+  </div>
+  <div class="deck" id="deck">
+   <div class="orb" aria-hidden="true"></div>
+   <div class="dks" id="dks">
+    <a class="dk" href="#rky" data-p="0" aria-label="RKY Careers website, open the case study"><div class="win"><div class="bar" aria-hidden="true"><i></i><i></i><i></i><span>rkycareers.com</span><em>Website</em></div><div class="vp"><img src="assets/rky/home.webp" alt="RKY Careers website home page" width="1080" height="675"></div></div></a>
+    <a class="dk" href="#styke" data-p="1" aria-label="Styke website and app, open the case study"><div class="win"><div class="bar" aria-hidden="true"><i></i><i></i><i></i><span>Styke · landing page</span><em>Website + app</em></div><div class="vp vst"><img class="cy on" src="assets/hd/st-d-default.webp" alt="Styke desktop landing page" width="716" height="462"><img class="cy" src="assets/hd/st-d-travel.webp" alt="" width="716" height="462"><img class="cy" src="assets/hd/st-d-sale.webp" alt="" width="716" height="462"><img class="cy" src="assets/hd/st-d-salehover.webp" alt="" width="716" height="462"></div></div></a>
+    <a class="dk" href="#budget" data-p="2" aria-label="Budgeting app, open the case study"><div class="win"><div class="bar" aria-hidden="true"><i></i><i></i><i></i><span>Budgeting app · mobile</span><em>App</em></div><div class="vp vbu"><div class="ph"><img src="assets/scr/bu-home.webp" alt="Budgeting app home screen" width="270" height="583"></div><div class="ph"><img src="assets/scr/bu-summary.webp" alt="Budgeting app monthly summary" width="296" height="641"></div><div class="ph"><img src="assets/scr/bu-wallet.webp" alt="Budgeting app wallet" width="449" height="974"></div></div></div></a>
+   </div>
+   <div class="dkn" role="group" aria-label="Show a project">
+    <button type="button" data-i="0" aria-pressed="true"><b>RKY Careers</b><small>30,000+ visits</small><i aria-hidden="true"></i></button>
+    <button type="button" data-i="1" aria-pressed="false"><b>Styke</b><small>20,000+ downloads</small><i aria-hidden="true"></i></button>
+    <button type="button" data-i="2" aria-pressed="false"><b>Budgeting app</b><small>2,000+ sign-ups</small><i aria-hidden="true"></i></button>
+   </div>
+  </div>
+ </div>
+</header>
+
+<div class="mq" aria-hidden="true"><div class="t">
+ <span>User flows</span><i>✦</i><span>Wireframes</span><i>✦</i><span>UI design</span><i>✦</i><span>Design systems</span><i>✦</i><span>Prototyping</span><i>✦</i><span>Usability testing</span><i>✦</i><span>Responsive web</span><i>✦</i><span>Developer handover</span><i>✦</i><span>Brand campaigns</span><i>✦</i><span>Motion</span><i>✦</i>
+ <span>User flows</span><i>✦</i><span>Wireframes</span><i>✦</i><span>UI design</span><i>✦</i><span>Design systems</span><i>✦</i><span>Prototyping</span><i>✦</i><span>Usability testing</span><i>✦</i><span>Responsive web</span><i>✦</i><span>Developer handover</span><i>✦</i><span>Brand campaigns</span><i>✦</i><span>Motion</span><i>✦</i>
+</div></div>
+
+<section class="sec wrap" id="work" aria-labelledby="wk-h">
+ <div class="whead">
+  <div><span class="eyebrow rv">Selected case studies</span><h2 class="h2 rv" id="wk-h">Three products,<br>flow to finish</h2></div>
+  <div class="filters rv" role="group" aria-label="Filter projects"><button type="button" aria-pressed="true" data-f="all">All</button><button type="button" aria-pressed="false" data-f="web">Web</button><button type="button" aria-pressed="false" data-f="app">Mobile app</button></div>
+ </div>
+ <div class="bento">
+  <a class="wc big rv" href="#rky" data-k="web">
+   <div class="st g-rky"><img src="assets/rky/home.webp" alt="" style="left:6%;top:14%;width:62%;border-radius:12px;box-shadow:0 30px 60px -20px #6b250a" loading="lazy"><img src="assets/rky-phone.webp" alt="" style="right:8%;top:10%;width:17%;border-radius:22px;border:6px solid #1d0b03;box-shadow:0 30px 60px -20px #6b250a" loading="lazy"></div>
+   <div class="info"><h3>RKY Careers</h3><p>A ten-page website that takes people from "which course?" to enrolled.</p><span class="go" aria-hidden="true">→</span><div class="tg"><span>Website</span><span>Responsive</span><span>10 pages</span><span>Live</span><span class="rt">30,000+ visits in 3 months</span></div></div>
+  </a>
+  <a class="wc rv" href="#styke" data-k="web app">
+   <div class="st g-st"><img src="assets/hd/st-jobs.webp" alt="" style="left:6%;top:12%;width:27%;border-radius:18px;box-shadow:0 30px 50px -16px #061844" loading="lazy"><img src="assets/hd/st-chats.webp" alt="" style="left:37%;top:20%;width:27%;border-radius:18px;box-shadow:0 30px 50px -16px #061844" loading="lazy"><img src="assets/hd/st-wallet.webp" alt="" style="left:68%;top:28%;width:27%;border-radius:18px;box-shadow:0 30px 50px -16px #061844" loading="lazy"></div>
+   <div class="info"><h3>Styke</h3><p>One app for travel buddies, domestic work and distress sales.</p><span class="go" aria-hidden="true">→</span><div class="tg"><span>Website</span><span>Mobile app</span><span class="rt">20,000+ downloads in 2 months</span></div></div>
+  </a>
+  <a class="wc rv" href="#budget" data-k="app">
+   <div class="st g-bu"><img src="assets/scr/bu-home.webp" alt="" style="left:6%;top:12%;width:27%;border-radius:18px;box-shadow:0 30px 50px -16px #2a1068" loading="lazy"><img src="assets/scr/bu-summary.webp" alt="" style="left:37%;top:20%;width:27%;border-radius:18px;box-shadow:0 30px 50px -16px #2a1068" loading="lazy"><img src="assets/scr/bu-add2.webp" alt="" style="left:68%;top:28%;width:27%;border-radius:18px;box-shadow:0 30px 50px -16px #2a1068" loading="lazy"></div>
+   <div class="info"><h3>Budgeting app</h3><p>Track spending, log an expense in seconds, move money.</p><span class="go" aria-hidden="true">→</span><div class="tg"><span>Mobile app</span><span>Flows to UI</span><span class="rt">2,000+ sign-ups in 3 months</span></div></div>
+  </a>
+ </div>
+</section>
+
+<!-- ============ RKY ============ -->
+<article class="case sec wrap" id="rky" aria-labelledby="rky-h">
+ <div class="cover g-rky rv">
+  <span class="num">Case study 01 · Website · UK</span>
+  <h2 id="rky-h">RKY Careers</h2>
+  <p class="sum">A UK training company that helps people move into tech and AI roles through courses, real work experience and career support. I designed its website: ten pages that take a visitor from "which course is right for me?" to enrolled.</p>
+  <div class="art" aria-hidden="true"><div class="pz" style="width:40%"><img src="assets/rky-phone.webp" alt="" width="780" height="1688" loading="lazy"></div></div>
+ </div>
+ <dl class="meta rv">
+  <div><dt>Role</dt><dd>Lead designer, end to end</dd></div>
+  <div><dt>Platform</dt><dd>Responsive website</dd></div>
+  <div><dt>Scope</dt><dd>10 pages, home to affiliate programme</dd></div>
+  <div><dt>Tools</dt><dd>Figma</dd></div>
+  <div><dt>Status</dt><dd>Live · <a href="https://rkycareers.com/" target="_blank" rel="noopener">rkycareers.com ↗</a></dd></div>
+ </dl>
+ <div class="cbody">
+  <nav class="toc" aria-label="RKY Careers chapters"><p>On this page</p><a href="#rky-brief">The brief</a><a href="#rky-process">Process</a><a href="#rky-site">The website</a><a href="#rky-why">Key decisions</a><a href="#rky-sys">Visual system</a><a href="#rky-out">Results</a></nav>
+  <div>
+   <section class="chap" id="rky-brief"><span class="eyebrow rv">The brief</span><h3 class="rv">Turn interest into enrolments</h3>
+    <div class="cards3">
+     <div class="cd rv"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 8v4l3 2"/></svg></div><h4>The challenge</h4><p>Visitors arrive at different stages. Some know the course they want; many are career changers who don't know where to start.</p></div>
+     <div class="cd rv"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 12l5 5L20 6"/></svg></div><h4>The goal</h4><p>Give both groups a clear next step from the first screen, and show enough proof that a first-time visitor trusts the company.</p></div>
+     <div class="cd rv"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18M8 4v5"/></svg></div><h4>The scope</h4><p>Ten pages covering courses, cohort dates, career services, jobs, the company, the blog and partners, all responsive.</p></div>
+    </div>
+   </section>
+   <section class="chap" id="rky-process"><span class="eyebrow rv">Process</span><h3 class="rv">How it came together</h3><p class="lead rv">Five stages, from a site map to the live site. It plays on its own; tap any stage to stop and look closer.</p>
+    <div class="rv tour" id="tour">
+     <div class="tbar"><button type="button" class="tplay" id="tplay" aria-pressed="true"><span class="ic" aria-hidden="true"></span><span class="tx">Pause tour</span></button></div>
+     <div class="steps" role="tablist" aria-label="RKY Careers process" style="--n:5"><i class="fill" aria-hidden="true"></i>
+      <button role="tab" aria-selected="true"><i>1</i><b>Structure</b></button><button role="tab" aria-selected="false" tabindex="-1"><i>2</i><b>Wireframes</b></button><button role="tab" aria-selected="false" tabindex="-1"><i>3</i><b>UI</b></button><button role="tab" aria-selected="false" tabindex="-1"><i>4</i><b>Responsive</b></button><button role="tab" aria-selected="false" tabindex="-1"><i>5</i><b>Handover</b></button>
+     </div>
+     <div class="spanel" role="tabpanel"><div class="stx"><h4>Map the site</h4><p>Listed every page the business needed and grouped them by what visitors look for: learning, career help, the company and partnerships. Those groups became the navigation.</p><div class="out"><span class="chip">Site map</span><span class="chip">Navigation groups</span></div></div><figure class="svis smap" aria-label="Site map, redrawn from the live site"><span class="n root">Home</span><div class="br"><div><span class="n g">Learning</span><span class="n">Courses</span><span class="n">Cohort calendar</span></div><div><span class="n g">Career help</span><span class="n">Career shop</span><span class="n">Jobs</span></div><div><span class="n g">Company</span><span class="n">About</span><span class="n">Blog</span><span class="n">Contact</span></div><div><span class="n g">Partners</span><span class="n">Affiliate</span></div></div><figcaption>Site map, redrawn from the live navigation</figcaption></figure></div>
+     <div class="spanel" role="tabpanel" hidden><div class="stx"><h4>Agree the layout in grey</h4><p>Laid out each page without colour, so the order of content, the main actions and the proof points were agreed before visual design.</p><div class="out"><span class="chip">Page wireframes</span></div></div><figure class="svis sord"><div class="mini"><img src="assets/rky/home.webp" alt="RKY Careers home page with its content order marked" width="1080" height="675" loading="lazy"><span class="mk" style="left:50%;top:4%"><i>1</i>Navigation groups</span><span class="mk" style="left:50%;top:33%"><i>2</i>One headline</span><span class="mk" style="left:50%;top:62%"><i>3</i>Two routes in</span><span class="mk" style="left:55%;top:76%"><i>4</i>Proof line</span></div><figcaption>The order agreed in grey, as it reads on the live page</figcaption></figure></div>
+     <div class="spanel" role="tabpanel" hidden><div class="stx"><h4>Design the interface</h4><p>Built the pages from one set of parts: a photo-led header with one action, repeatable cards for courses and products, and a dark closing band that asks for the next step.</p><div class="out"><span class="chip">10 page designs</span><span class="chip">Card components</span></div></div><figure class="svis sui"><div class="mini cyc"><img class="on" src="assets/rky/home.webp" alt="RKY Careers home page" width="1080" height="675" loading="lazy"><img src="assets/rky/courses.webp" alt="" width="1080" height="675" loading="lazy"><img src="assets/rky/career-shop.webp" alt="" width="1080" height="675" loading="lazy"><img src="assets/rky/jobs.webp" alt="" width="1080" height="675" loading="lazy"></div><figcaption>One set of parts across every page</figcaption></figure></div>
+     <div class="spanel" role="tabpanel" hidden><div class="stx"><h4>Make it work on phones</h4><p>Defined how each section stacks on small screens: buttons go full width and the proof line wraps, so both main routes stay within reach of a thumb.</p><div class="out"><span class="chip">Mobile layouts</span></div></div><figure class="svis sresp"><div class="mini"><img src="assets/rky/home.webp" alt="RKY Careers home page on desktop" width="1080" height="675" loading="lazy"></div><div class="mph"><img src="assets/rky-phone.webp" alt="The same page on a phone" width="780" height="1688" loading="lazy"></div><figcaption>Desktop to phone: sections stack, buttons go full width</figcaption></figure></div>
+     <div class="spanel" role="tabpanel" hidden><div class="stx"><h4>Hand over and check</h4><p>Prepared organised files for the developers, answered questions during the build, and checked the live pages against the designs.</p><div class="out"><span class="chip">Developer files</span><span class="chip">Build review</span></div></div><figure class="svis shand"><div class="mini wide"><img src="assets/rky-pages.webp" alt="All RKY Careers page designs side by side" width="772" height="350" loading="lazy"><i class="scan" aria-hidden="true"></i></div><figcaption>Every page checked against the build</figcaption></figure></div>
+    </div>
+   </section>
+   <section class="chap" id="rky-site"><span class="eyebrow rv">The website</span><h3 class="rv">Click through the live pages</h3>
+    <div class="tabs rv" role="tablist" aria-label="RKY views"><button role="tab" aria-selected="true" aria-controls="rk-a" id="rk-ta">Live pages</button><button role="tab" aria-selected="false" aria-controls="rk-b" id="rk-tb" tabindex="-1">On a phone</button><button role="tab" aria-selected="false" aria-controls="rk-c" id="rk-tc" tabindex="-1">All ten designs</button></div>
+    <div role="tabpanel" id="rk-a" aria-labelledby="rk-ta">
+     <div class="explorer g-rky">
+      <div class="ptabs" role="group" aria-label="Choose a page" id="ptabs">
+       <button type="button" aria-pressed="true" data-p="home" data-u="rkycareers.com">Home</button><button type="button" aria-pressed="false" data-p="courses" data-u="rkycareers.com/courses">Courses</button><button type="button" aria-pressed="false" data-p="cohort-calendar" data-u="rkycareers.com/cohort-calendar">Cohort calendar</button><button type="button" aria-pressed="false" data-p="career-shop" data-u="rkycareers.com/career-shop">Career shop</button><button type="button" aria-pressed="false" data-p="jobs" data-u="rkycareers.com/jobs">Jobs</button><button type="button" aria-pressed="false" data-p="about" data-u="rkycareers.com/about">About</button><button type="button" aria-pressed="false" data-p="affiliate" data-u="rkycareers.com/affiliate">Affiliate</button><button type="button" aria-pressed="false" data-p="contact" data-u="rkycareers.com/contact">Contact</button>
+      </div>
+      <div class="bz"><div class="bar" aria-hidden="true"><i></i><i></i><i></i><span id="purl">rkycareers.com</span></div><div class="scr"><img id="pimg" src="assets/rky/home.webp" alt="RKY Careers live page: Home" width="1080" height="675" loading="lazy"></div></div>
+      <p class="pnote" id="pnote" aria-live="polite">Home: two routes from the first screen, "Find my course" or a two-minute quiz.</p>
+     </div>
+    </div>
+    <div role="tabpanel" id="rk-b" aria-labelledby="rk-tb" hidden>
+     <div class="explorer g-rky"><div class="duo" style="margin-top:0"><div style="color:#3b1a0b"><h4 style="font-size:clamp(22px,2.4vw,30px);font-weight:800">Built for thumbs</h4><p style="margin-top:10px;font-weight:600">On phones the two main buttons stack full width and the proof line wraps under them, so a visitor can choose a route without scrolling.</p></div><div class="pz" style="max-width:250px;margin-inline:auto;width:100%"><img src="assets/rky-phone.webp" alt="RKY Careers home page on a phone with stacked full-width buttons." width="780" height="1688" loading="lazy"></div></div></div>
+    </div>
+    <div role="tabpanel" id="rk-c" aria-labelledby="rk-tc" hidden>
+     <div class="ov"><img src="assets/rky-pages.webp" alt="All ten RKY Careers page designs side by side, sharing an orange and dark palette and a repeating card layout." width="772" height="350" loading="lazy"></div>
+     <p style="margin-top:12px;color:var(--mut2);font-size:14px">The original ten designs in Figma. The live site has kept growing since launch, so some pages differ.</p>
+    </div>
+   </section>
+   <section class="chap" id="rky-why"><span class="eyebrow rv">Key decisions</span><h3 class="rv">Why it looks the way it does</h3>
+    <div class="decisions rv">
+     <details open><summary>Two routes from the first screen</summary><p>People who know what they want go straight to "Find my course". People who don't take a short quiz. Nobody has to read the whole page to know what to do next.</p></details>
+     <details><summary>Orange only means "act"</summary><p>The brand orange is kept for buttons and key links, so the next step always stands out against cream, white and near-black.</p></details>
+     <details><summary>Proof before scrolling</summary><p>Review scores, the number of people trained and accreditation sit right under the main buttons, where a first-time visitor decides whether to trust the company.</p></details>
+     <details><summary>One card for everything</summary><p>Courses, career products, jobs and blog posts share one card pattern, so the team can add new content without new design work.</p></details>
+    </div>
+   </section>
+   <section class="chap" id="rky-sys"><span class="eyebrow rv">Visual system</span><h3 class="rv">Palette</h3><p class="lead rv">Colours sampled from the live site. Click a swatch to copy it.</p>
+    <div class="pal rv"><button class="sw" type="button" data-hex="#F8804C"><i style="background:#F8804C"></i><span>Action orange<em>#F8804C</em></span></button><button class="sw" type="button" data-hex="#B23C1A"><i style="background:#B23C1A"></i><span>Rust<em>#B23C1A</em></span></button><button class="sw" type="button" data-hex="#FCEFE4"><i style="background:#FCEFE4"></i><span>Cream<em>#FCEFE4</em></span></button><button class="sw" type="button" data-hex="#17140F"><i style="background:#17140F"></i><span>Ink<em>#17140F</em></span></button></div>
+   </section>
+   <section class="chap" id="rky-out"><span class="eyebrow rv">Results</span><h3 class="rv">What the launch did</h3>
+    <div class="res rv"><div class="rtop"><span class="rk">Result</span></div><b class="rn"><span data-to="30000">30,000</span>+ <em>site visits</em></b><p>in the first 3 months after the website launched</p><div class="tl" style="--m:3" aria-hidden="true"><i></i><div><span>Launch</span><span>Month 1</span><span>Month 2</span><span>Month 3</span></div></div></div>
+    <h4 class="shiph rv">What shipped</h4>
+    <div class="ship rv"><div><i class="si" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M8 3h9a2 2 0 0 1 2 2v12"/><rect x="4" y="7" width="12" height="14" rx="2"/><path d="M7 12h6M7 16h4"/></svg></i><b><em>10</em> pages</b><span>designed as one system, desktop and mobile</span></div><div><i class="si" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></svg></i><b>Live</b><span>at rkycareers.com, and still growing</span></div><div><i class="si" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="3"/><path d="M3 10h18M7 15h5"/></svg></i><b><em>1</em> card</b><span>pattern reused for courses, products, jobs and posts</span></div></div>
+    <a class="next rv" href="#styke"><span><small>Next case study</small><b>Styke</b></span><span class="go" aria-hidden="true">→</span></a>
+   </section>
+  </div>
+ </div>
+</article>
+
+<!-- ============ STYKE ============ -->
+<article class="case sec wrap" id="styke" aria-labelledby="st-h">
+ <div class="cover g-st dark rv">
+  <span class="num">Case study 02 · Website &amp; mobile app</span>
+  <h2 id="st-h">Styke</h2>
+  <p class="sum">An all-in-one service app that connects people with travel companions, domestic workers and distress sales. I designed the marketing website and the mobile app, from hover states to booking, payment and chat.</p>
+  <div class="art" aria-hidden="true"><div class="pz"><img src="assets/hd/st-chats.webp" alt="" loading="lazy"></div><div class="pz"><img src="assets/hd/st-wallet.webp" alt="" loading="lazy"></div></div>
+ </div>
+ <dl class="meta rv">
+  <div><dt>Role</dt><dd>Lead designer, end to end</dd></div>
+  <div><dt>Platforms</dt><dd>Responsive website and mobile app</dd></div>
+  <div><dt>Scope</dt><dd>Landing pages, services, booking, payment, inbox</dd></div>
+  <div><dt>Tools</dt><dd>Figma</dd></div>
+  <div><dt>Status</dt><dd>Launched</dd></div>
+ </dl>
+ <div class="cbody">
+  <nav class="toc" aria-label="Styke chapters"><p>On this page</p><a href="#st-brief">The brief</a><a href="#st-web">Website</a><a href="#st-app">Booking flow</a><a href="#st-inbox">Inbox</a><a href="#st-sys">Visual system</a><a href="#st-out">Results</a></nav>
+  <div>
+   <section class="chap" id="st-brief"><span class="eyebrow rv">The brief</span><h3 class="rv">Three services, one simple app</h3>
+    <div class="cards3">
+     <div class="cd rv"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 8v4l3 2"/></svg></div><h4>The challenge</h4><p>Travel companions, domestic work and distress sales are very different services. Put together carelessly, they read as three apps in one.</p></div>
+     <div class="cd rv"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 12l5 5L20 6"/></svg></div><h4>The goal</h4><p>One clear story on the website, and an app where finding, booking, paying and talking to someone all feel like the same product.</p></div>
+     <div class="cd rv"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="7" y="2" width="10" height="20" rx="2"/><path d="M11 18h2"/></svg></div><h4>The scope</h4><p>Desktop and mobile landing pages with every hover state, plus the app's browse, detail, booking, payment, chat and call screens.</p></div>
+    </div>
+   </section>
+   <section class="chap" id="st-web"><span class="eyebrow rv">Website</span><h3 class="rv">Every state, designed</h3><p class="lead rv">Each of the three services in the hero has its own default and hover state: the photo dims and the service name appears. Pick a service, then drag the handle to compare.</p>
+    <div class="svc rv" role="group" aria-label="Choose a service" id="svc"><button type="button" aria-pressed="true" data-a="st-d-default" data-b="st-d-travel">Travel companions</button><button type="button" aria-pressed="false" data-a="st-d-sale" data-b="st-d-salehover">Distress sales</button><button type="button" aria-pressed="false" data-a="st-d-domestic" data-b="st-d-domhover">Domestic jobs</button></div>
+    <div class="cmp rv" id="cmp" style="--x:50%"><img id="cmpA" src="assets/hd/st-d-default.webp" alt="Styke desktop landing page, default state: Simplify Your Life, Your All-in-One Solution, above the service photos." width="716" height="462" loading="lazy"><div class="top"><img id="cmpB" src="assets/hd/st-d-travel.webp" alt="" width="716" height="462" loading="lazy"></div><span class="lab l">Default</span><span class="lab r">Hover</span><span class="hdl" aria-hidden="true"></span><input type="range" min="0" max="100" value="50" aria-label="Compare default and hover states"></div>
+    <div class="sthumbs rv" aria-hidden="true"><img src="assets/hd/st-d-default.webp" alt="" loading="lazy"><img src="assets/hd/st-d-travel.webp" alt="" loading="lazy"><img src="assets/hd/st-d-sale.webp" alt="" loading="lazy"><img src="assets/hd/st-d-salehover.webp" alt="" loading="lazy"><img src="assets/hd/st-d-domestic.webp" alt="" loading="lazy"><img src="assets/hd/st-d-domhover.webp" alt="" loading="lazy"><span>6 hero states, 3 services</span></div>
+    <div class="duo rv" style="grid-template-columns:minmax(0,.45fr) minmax(0,1fr);margin-top:26px">
+     <div class="ov" style="background:#fff;max-width:260px;margin-top:0"><img src="assets/st-services.webp" alt="Styke services section: three services joined by one curved line." width="224" height="396" loading="lazy"></div>
+     <div><h4 style="font-size:22px;font-weight:700">One path through three services</h4><p style="color:var(--mut);margin-top:10px">The services alternate left and right, joined by a single curved line, so the section reads as one journey instead of three unrelated blocks. Each has a short benefit headline and one button.</p></div>
+    </div>
+    <h4 class="subh rv">The same care inside the app</h4><p class="lead rv" style="margin-top:8px">Six more Styke app screens, each designed down to its empty fields and labels. Scroll sideways or use the arrows.</p>
+    <div class="galw rv"><div class="gal" id="gal" tabindex="0" role="region" aria-label="Styke app screens">
+<figure><div class="pz"><img src="assets/hd/st-newtrip.webp" alt="Styke app: New trip screen" width="484" height="1064" loading="lazy"></div><figcaption><b>New trip</b>Every detail a traveller sets, in one form with one action at the bottom.</figcaption></figure>
+<figure><div class="pz"><img src="assets/hd/st-jobs.webp" alt="Styke app: Suggested jobs screen" width="484" height="1064" loading="lazy"></div><figcaption><b>Suggested jobs</b>Time, hours, date and pay as tags, so jobs compare at a glance.</figcaption></figure>
+<figure><div class="pz"><img src="assets/hd/st-pay.webp" alt="Styke app: Payment method screen" width="484" height="1064" loading="lazy"></div><figcaption><b>Payment method</b>Connected methods first; adding a card is one button.</figcaption></figure>
+<figure><div class="pz"><img src="assets/hd/st-wallet.webp" alt="Styke app: Wallet screen" width="484" height="1064" loading="lazy"></div><figcaption><b>Wallet</b>Balance hidden by default. Send, withdraw, history and referrals one tap away.</figcaption></figure>
+<figure><div class="pz"><img src="assets/hd/st-notif.webp" alt="Styke app: Notifications screen" width="484" height="1064" loading="lazy"></div><figcaption><b>Notifications</b>Grouped by day, each kind with its own colour.</figcaption></figure>
+<figure><div class="pz"><img src="assets/hd/st-call.webp" alt="Styke app: Group call screen" width="484" height="1064" loading="lazy"></div><figcaption><b>Group call</b>A trip group on one call, with the route as the title.</figcaption></figure>
+    </div><div class="galb"><button type="button" id="galP" aria-label="Previous screens">←</button><button type="button" id="galN" aria-label="Next screens">→</button></div></div>
+   </section>
+   <section class="chap" id="st-app"><span class="eyebrow rv">Booking flow</span><h3 class="rv">From browsing to booked in three screens</h3><p class="lead rv">Step through the flow and tap the orange pins to see why each part is there.</p>
+    <div class="flowui g-st rv" id="sflow">
+     <div class="pz"><div class="screen" id="sscr"><img src="assets/hd/st-browse.webp" alt="Styke app, Browse screen" width="491" height="1065"></div></div>
+     <div class="fside">
+      <div class="stepper" role="group" aria-label="Booking steps"><button type="button" aria-pressed="true">1 · Browse</button><button type="button" aria-pressed="false">2 · Detail</button><button type="button" aria-pressed="false">3 · Book</button></div>
+      <h4 id="sttl">Browse</h4>
+      <div class="pn" id="spn" aria-live="polite"></div>
+      <div class="navbtns"><button type="button" id="sprev" aria-label="Previous step">←</button><button type="button" id="snext" aria-label="Next step">→</button></div>
+      <p class="hint">Tip: tap a numbered pin on the phone.</p>
+     </div>
+    </div>
+   </section>
+   <section class="chap" id="st-inbox"><span class="eyebrow rv">Inbox</span><h3 class="rv">Talk before you travel</h3><p class="lead rv">Chats and calls live together, so people can get to know a travel buddy or worker before they commit. Unread counts and call labels (incoming, outgoing, missed) make it easy to scan.</p>
+    <div class="fan g-st rv"><div class="pz"><img src="assets/hd/st-chats.webp" alt="Styke inbox, chats tab with unread badges." width="484" height="1064" loading="lazy"></div><div class="pz"><img src="assets/hd/st-chat.webp" alt="A chat conversation in Styke." width="484" height="1064" loading="lazy"></div><div class="pz"><img src="assets/hd/st-calls.webp" alt="Styke inbox, calls tab with incoming, outgoing and missed labels." width="484" height="1064" loading="lazy"></div></div>
+   </section>
+   <section class="chap" id="st-sys"><span class="eyebrow rv">Visual system</span><h3 class="rv">Palette</h3><p class="lead rv">Colours sampled from the app screens. Click a swatch to copy it.</p>
+    <div class="pal rv"><button class="sw" type="button" data-hex="#1A3C94"><i style="background:#1A3C94"></i><span>Styke navy<em>#1A3C94</em></span></button><button class="sw" type="button" data-hex="#4294F0"><i style="background:#4294F0"></i><span>Sky<em>#4294F0</em></span></button><button class="sw" type="button" data-hex="#F6F8F8"><i style="background:#F6F8F8"></i><span>Mist<em>#F6F8F8</em></span></button><button class="sw" type="button" data-hex="#FFFFFF"><i style="background:#FFFFFF"></i><span>White<em>#FFFFFF</em></span></button></div>
+   </section>
+   <section class="chap" id="st-out"><span class="eyebrow rv">Results</span><h3 class="rv">What the launch did</h3>
+    <div class="res rv"><div class="rtop"><span class="rk">Result</span><span class="stores"><span>Google Play</span><span>App Store</span></span></div><b class="rn"><span data-to="20000">20,000</span>+ <em>downloads</em></b><p>across Google Play and the App Store within 2 months of launch</p><div class="tl" style="--m:2" aria-hidden="true"><i></i><div><span>Launch</span><span>Month 1</span><span>Month 2</span></div></div></div>
+    <h4 class="shiph rv">What shipped</h4>
+    <div class="ship rv"><div><i class="si" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="14" height="11" rx="2"/><path d="M6 19h6"/><rect x="17" y="8" width="5" height="12" rx="1.5"/></svg></i><b><em>2</em> platforms</b><span>a responsive website and a mobile app</span></div><div><i class="si" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7" rx="2"/><rect x="14" y="3" width="7" height="7" rx="2"/><rect x="3" y="14" width="7" height="7" rx="2"/><path d="M14 17.5h7M17.5 14v7"/></svg></i><b><em>3</em> services</b><span>in one booking, payment and chat system</span></div><div><i class="si" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 15c-1.5 1.5-2 5-2 5s3.5-.5 5-2"/><path d="M9 15l-3-3c1.8-5 5.5-8.5 13-9-.5 7.5-4 11.2-9 13z"/><circle cx="15" cy="9" r="1.6"/></svg></i><b>Launched</b><span>with every hover and app state handed over</span></div></div>
+    <a class="next rv" href="#budget"><span><small>Next case study</small><b>Budgeting app</b></span><span class="go" aria-hidden="true">→</span></a>
+   </section>
+  </div>
+ </div>
+</article>
+
+<!-- ============ BUDGET ============ -->
+<article class="case sec wrap" id="budget" aria-labelledby="bu-h">
+ <div class="cover g-bu dark rv">
+  <span class="num">Case study 03 · Mobile app · Personal finance</span>
+  <h2 id="bu-h">Budgeting app</h2>
+  <p class="sum">A personal finance app for tracking spending against a budget, adding expenses in seconds and moving money in and out of a wallet. I started with the user flow and wireframes, then designed the full interface.</p>
+  <div class="art" aria-hidden="true"><div class="pz"><img src="assets/scr/bu-summary.webp" alt="" loading="lazy"></div><div class="pz"><img src="assets/scr/bu-wallet.webp" alt="" loading="lazy"></div></div>
+ </div>
+ <dl class="meta rv">
+  <div><dt>Role</dt><dd>Lead designer, end to end</dd></div>
+  <div><dt>Platform</dt><dd>Mobile app</dd></div>
+  <div><dt>Scope</dt><dd>Onboarding, home, summary, expenses, wallet, profile</dd></div>
+  <div><dt>Tools</dt><dd>Figma</dd></div>
+  <div><dt>Status</dt><dd>Launched</dd></div>
+ </dl>
+ <div class="cbody">
+  <nav class="toc" aria-label="Budgeting app chapters"><p>On this page</p><a href="#bu-brief">The brief</a><a href="#bu-flow">User flow</a><a href="#bu-wire">Wireframes</a><a href="#bu-proto">Prototype</a><a href="#bu-sys">Visual system</a><a href="#bu-out">Results</a></nav>
+  <div>
+   <section class="chap" id="bu-brief"><span class="eyebrow rv">The brief</span><h3 class="rv">Know where the money went</h3>
+    <div class="cards3">
+     <div class="cd rv"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 8v4l3 2"/></svg></div><h4>The challenge</h4><p>Tracking spending only works if logging an expense is quicker than forgetting about it.</p></div>
+     <div class="cd rv"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 12l5 5L20 6"/></svg></div><h4>The goal</h4><p>Show the budget left at a glance, make adding an expense a few taps, and keep the wallet simple.</p></div>
+     <div class="cd rv"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="7" y="2" width="10" height="20" rx="2"/><path d="M11 18h2"/></svg></div><h4>The scope</h4><p>Onboarding, sign-up and verification, then five areas: home, summary, add expense, wallet and profile.</p></div>
+    </div>
+   </section>
+   <section class="chap" id="bu-flow"><span class="eyebrow rv">User flow</span><h3 class="rv">Five areas, one tap apart</h3><p class="lead rv">The flow, rebuilt from the original file. Pick a branch and the prototype below jumps to that screen.</p>
+    <div class="flow rv" id="flow">
+     <div class="ftop"><span class="nd s">Start</span><span class="arw">→</span><span class="nd">Onboarding</span><span class="arw">→</span><span class="nd">Sign up</span><span class="arw">→</span><span class="nd">Verification</span><span class="arw">→</span><span class="nd">Log in</span></div>
+     <div class="fstem"></div>
+     <div class="fcols">
+      <div class="fc on" data-go="home"><button type="button" aria-pressed="true">Home</button><span>Balance overview</span><span>Top spending</span><span>Categories</span><span>Notifications</span></div>
+      <div class="fc" data-go="summary"><button type="button" aria-pressed="false">Summary</button><span>Spending summary</span><span>Category breakdown</span><span>Monthly report</span><span>Insights</span></div>
+      <div class="fc" data-go="add1"><button type="button" aria-pressed="false">Add expense</button><span>New expense</span><span>Select category</span><span>Confirmation</span><span>Expense history</span></div>
+      <div class="fc" data-go="wallet"><button type="button" aria-pressed="false">Wallet</button><span>Add money</span><span>Withdraw money</span><span>Link bank account</span><span>Confirmation</span></div>
+      <div class="fc" data-go="profile"><button type="button" aria-pressed="false">Profile</button><span>Personal details</span><span>Security</span><span>Preferences</span><span>Log out</span></div>
+     </div>
+    </div>
+   </section>
+   <section class="chap" id="bu-wire"><span class="eyebrow rv">Wireframes</span><h3 class="rv">Every screen in grey first</h3><p class="lead rv">Structure and content were agreed for every screen, including onboarding, sign-up and verification, before any colour.</p>
+    <div class="ov rv" style="background:#fff"><img src="assets/fn-wire.webp" alt="Grey wireframes for home, summary, wallet, add expense, expense history, profile, onboarding, sign up, log in, verification, add money, withdraw, link bank and confirmation screens." width="770" height="294" loading="lazy"></div>
+   </section>
+   <section class="chap" id="bu-proto"><span class="eyebrow rv">Prototype</span><h3 class="rv">Try it yourself</h3><p class="lead rv">This phone works. Tap the tab bar, add an expense, or add money to the wallet. Glowing areas show where to tap next.</p>
+    <div class="proto g-bu rv">
+     <div class="ptxt">
+      <h4 id="ptl">Home</h4>
+      <div class="now" id="pnow" aria-live="polite"></div>
+      <div class="crumbs" role="group" aria-label="Jump to a screen" id="pjump"><button type="button" data-go="home" aria-pressed="true">Home</button><button type="button" data-go="summary" aria-pressed="false">Summary</button><button type="button" data-go="add1" aria-pressed="false">Add expense</button><button type="button" data-go="wallet" aria-pressed="false">Wallet</button><button type="button" data-go="profile" aria-pressed="false">Profile</button></div>
+      <button class="tgl" type="button" id="hintT" aria-pressed="true"><i aria-hidden="true"></i>Highlight where to tap</button>
+     </div>
+     <div class="pz"><div class="screen hints" id="pscr"><img id="pimg2" src="assets/scr/bu-home.webp" alt="Budgeting app: Home screen" width="270" height="583"><div id="hots"></div></div></div>
+    </div>
+   </section>
+   <section class="chap" id="bu-sys"><span class="eyebrow rv">Visual system</span><h3 class="rv">Palette</h3><p class="lead rv">One purple for actions and the balance card; each spending category keeps its own colour wherever it appears. Click a swatch to copy it.</p>
+    <div class="pal rv"><button class="sw" type="button" data-hex="#7848E0"><i style="background:#7848E0"></i><span>Purple<em>#7848E0</em></span></button><button class="sw" type="button" data-hex="#FCFAF2"><i style="background:#FCFAF2"></i><span>Tip cream<em>#FCFAF2</em></span></button><button class="sw" type="button" data-hex="#FFFFFF"><i style="background:#FFFFFF"></i><span>White<em>#FFFFFF</em></span></button><button class="sw" type="button" data-hex="#1C1C1E"><i style="background:#1C1C1E"></i><span>Ink<em>#1C1C1E</em></span></button></div>
+   </section>
+   <section class="chap" id="bu-out"><span class="eyebrow rv">Results</span><h3 class="rv">What the launch did</h3>
+    <div class="res rv"><div class="rtop"><span class="rk">Result</span></div><b class="rn"><span data-to="2000">2,000</span>+ <em>sign-ups</em></b><p>in the first 3 months after launch</p><div class="tl" style="--m:3" aria-hidden="true"><i></i><div><span>Launch</span><span>Month 1</span><span>Month 2</span><span>Month 3</span></div></div></div>
+    <h4 class="shiph rv">What shipped</h4>
+    <div class="ship rv"><div><i class="si" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M3 9h18M9 9v12"/></svg></i><b><em>5</em> areas</b><span>home, summary, add expense, wallet and profile</span></div><div><i class="si" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="6" height="5" rx="1.5"/><rect x="15" y="4" width="6" height="5" rx="1.5"/><rect x="9" y="15" width="6" height="5" rx="1.5"/><path d="M9 6.5h6M18 9v3H12v3"/></svg></i><b>Flow first</b><span>user flow and wireframes for every screen before UI</span></div><div><i class="si" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 15c-1.5 1.5-2 5-2 5s3.5-.5 5-2"/><path d="M9 15l-3-3c1.8-5 5.5-8.5 13-9-.5 7.5-4 11.2-9 13z"/><circle cx="15" cy="9" r="1.6"/></svg></i><b>Launched</b><span>designed end to end and handed over</span></div></div>
+    <a class="next rv" href="#campaigns"><span><small>Next</small><b>Campaigns &amp; motion</b></span><span class="go" aria-hidden="true">→</span></a>
+   </section>
+  </div>
+ </div>
+</article>
+
+<!-- ============ CAMPAIGNS ============ -->
+<section class="sec wrap" id="campaigns" aria-labelledby="cp-h" style="border-top:1px solid var(--line)">
+ <span class="eyebrow rv">Brand &amp; campaigns</span>
+ <h2 class="h2 rv" id="cp-h">The launch side</h2>
+ <p class="lead rv">As a design lead I run campaigns for insurance, food, banking, beauty and real estate brands. The habits carry into product work: one clear idea, a system that scales, and a result to aim for. Tap any piece for details.</p>
+ <div class="cgrid">
+  <button class="cc t rv" type="button" data-t="Leadway · #NoLooseGuard" data-d="A brand line built to sit on every Leadway product, from auto to life." data-r="Bronze, Pitcher Awards 2025"><img src="https://adesanmiadedayo.github.io/img/nlg-1.jpg" alt="Leadway #NoLooseGuard campaign artwork." loading="lazy"><span class="res">Pitcher Bronze 2025</span><span class="cap"><b>Leadway · #NoLooseGuard</b><span>Brand line</span></span></button>
+  <button class="cc w rv" type="button" data-t="Auratress · Made for the Spotlight" data-d="A luxury hair launch across billboards, BRT bus wraps, key visuals and social." data-r=""><img src="https://adesanmiadedayo.github.io/brand/aura-1.jpg" alt="Auratress billboard." loading="lazy"><span class="cap"><b>Auratress · Made for the Spotlight</b><span>Launch campaign</span></span></button>
+  <button class="cc t rv" type="button" data-t="Leadway Pensure · Don't Be Jevvy" data-d="Getting young earners to start voluntary pension contributions, without a lecture." data-r="200%+ return on investment"><img src="https://adesanmiadedayo.github.io/img/jevvy-1.jpg" alt="Leadway Pensure Don't Be Jevvy campaign artwork." loading="lazy"><span class="res">200%+ ROI</span><span class="cap"><b>Leadway Pensure · Don't Be Jevvy</b><span>Pensions campaign</span></span></button>
+  <button class="cc rv" type="button" data-t="Leadway · The new Leadway.com" data-d="The launch campaign for Leadway's rebuilt website, where customers buy, renew and claim online." data-r="Over 75% of users tried the new site at launch"><img src="https://adesanmiadedayo.github.io/img/web-1.jpg" alt="Launch artwork for the new Leadway.com website." loading="lazy"><span class="res">75%+ tried it</span><span class="cap"><b>The new Leadway.com</b><span>Website launch</span></span></button>
+  <button class="cc rv" type="button" data-t="Alomo Bitters · Baba Na Baba" data-d="A premium, proud personality for a bitters brand on social." data-r="Sales from 40% to 60% in four months"><img src="https://adesanmiadedayo.github.io/brand/alomo-1.jpg" alt="Alomo Bitters campaign artwork." loading="lazy"><span class="res">Sales 40% → 60%</span><span class="cap"><b>Alomo Bitters</b><span>Social campaign</span></span></button>
+  <button class="cc w rv" type="button" data-t="Burger King · Something royal is coming" data-d="A teaser countdown that built excitement without revealing the launch." data-r=""><img src="https://adesanmiadedayo.github.io/brand/bk-1.jpg" alt="Burger King teaser artwork." loading="lazy" style="object-position:50% 30%"><span class="cap"><b>Burger King · Something royal is coming</b><span>Teaser campaign</span></span></button>
+ </div>
+</section>
+<dialog class="lb" id="lb" aria-labelledby="lbt"><div class="lbin"><img id="lbi" alt=""><div class="lbtx"><span class="eyebrow">Campaign</span><h4 id="lbt"></h4><p id="lbd"></p><p class="r" id="lbr"></p><div class="lbx"><button type="button" id="lbp" aria-label="Previous campaign">←</button><button type="button" id="lbn" aria-label="Next campaign">→</button><button type="button" id="lbc">Close</button></div></div></div></dialog>
+
+<section class="sec wrap" id="motion" aria-labelledby="mo-h" style="padding-top:0">
+ <span class="eyebrow rv">Motion</span>
+ <h2 class="h2 rv" id="mo-h">In motion</h2>
+ <div class="mgrid">
+  <figure class="mv rv"><div class="vb"><video src="https://adesanmiadedayo.github.io/motion/web.mp4" poster="https://adesanmiadedayo.github.io/motion/web.jpg" muted loop playsinline preload="none" aria-label="Leadway website teaser"></video><button class="pl" type="button" aria-label="Play">▶</button></div><figcaption><b>Leadway · Website teaser</b>Motion for the new Leadway.com launch.</figcaption></figure>
+  <figure class="mv rv"><div class="vb"><video src="https://adesanmiadedayo.github.io/motion/jevvy.mp4" poster="https://adesanmiadedayo.github.io/motion/jevvy.jpg" muted loop playsinline preload="none" aria-label="Don't Be Jevvy film"></video><button class="pl" type="button" aria-label="Play">▶</button></div><figcaption><b>Leadway Pensure · Don't Be Jevvy</b>Character-led pension film.</figcaption></figure>
+  <figure class="mv rv"><div class="vb"><video src="https://adesanmiadedayo.github.io/motion/crashers.mp4" poster="https://adesanmiadedayo.github.io/motion/crashers.jpg" muted loop playsinline preload="none" aria-label="Meet the Crashers reveal"></video><button class="pl" type="button" aria-label="Play">▶</button></div><figcaption><b>Leadway · Meet the Crashers</b>Black Friday character reveal.</figcaption></figure>
+ </div>
+</section>
+
+<section class="sec wrap" id="experience" aria-labelledby="xp-h" style="border-top:1px solid var(--line)">
+ <div class="xp">
+  <div><span class="eyebrow rv">Experience</span><h2 class="h2 rv" id="xp-h">Leading design teams</h2><p class="lead rv">I lead a team of designers across product and brand work, and stay hands-on in Figma for flows, interfaces and systems.</p>
+   <div class="caps rv"><span>User flows</span><span>Wireframing</span><span>UI design</span><span>Design systems</span><span>Prototyping</span><span>Usability testing</span><span>Responsive web</span><span>Developer handover</span><span>Art direction</span><span>Motion</span><span>Team leadership</span></div>
+  </div>
+  <div class="tl">
+   <div class="role rv"><span class="y">2025 – now</span><h4>Design Lead<span class="now">● now</span></h4><p>Purple Stardust (Intense Group), Lagos</p><p>Leading a team of 10 designers.</p></div>
+   <div class="role rv"><span class="y">2022 – 2025</span><h4>Senior Executive Art Director</h4><p>DigiEngage</p></div>
+   <div class="role rv"><span class="y">2021 – 2022</span><h4>Art Director</h4><p>IntenseNG</p></div>
+  </div>
+ </div>
+</section>
+</main>
+
+<section class="contact" id="contact" aria-labelledby="ct-h">
+ <span class="eyebrow">Contact</span>
+ <h2 id="ct-h">Got a product to build?</h2>
+ <p>I'm open to product, web and design lead roles, and to freelance projects. The quickest way to reach me is email.</p>
+ <div class="mail" data-email-only hidden><a class="big" id="mailA" href="#"></a><button type="button" id="copyM">Copy email</button></div>
+</section>
+<footer><span>Adedayo Adesanmi · Lagos, Nigeria</span><a href="#" id="mailF" data-email-only hidden></a><a href="#top">Back to top ↑</a></footer>
+<div class="cview" id="cview" aria-hidden="true">View</div>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+{const RM=matchMedia('(prefers-reduced-motion: reduce)').matches,FINE=matchMedia('(hover:hover) and (pointer:fine)').matches,$=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+ const toastEl=$('#toast');let tt;const toast=m=>{toastEl.textContent=m;toastEl.classList.add('on');clearTimeout(tt);tt=setTimeout(()=>toastEl.classList.remove('on'),1900)};
+ const copy=t=>{const ok=()=>toast('Copied '+t);(navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).then(ok,()=>{const a=document.createElement('textarea');a.value=t;document.body.appendChild(a);a.select();try{document.execCommand('copy');ok()}catch(e){toast(t)}a.remove()})};
+
+ /* email: set once on <body data-email> */
+ const EM=document.body.dataset.email.trim();
+ if(EM){$$('[data-email-only]').forEach(e=>e.hidden=false);[$('#mailA'),$('#mailF')].forEach(a=>{a.href='mailto:'+EM;a.textContent=EM});$('#copyM').addEventListener('click',()=>copy(EM))}
+
+ /* menu */
+ const mb=$('#mb'),mm=$('#mm');const close=()=>{mm.hidden=true;mb.setAttribute('aria-expanded','false')};
+ mb.addEventListener('click',e=>{e.stopPropagation();const o=mm.hidden;mm.hidden=!o;mb.setAttribute('aria-expanded',String(o));if(o)mm.querySelector('a').focus({preventScroll:true})});
+ mm.addEventListener('click',e=>{if(e.target.closest('a'))close()});
+ document.addEventListener('click',e=>{if(!mm.hidden&&!e.target.closest('#mm'))close()});
+ document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!mm.hidden){close();mb.focus()}});
+ addEventListener('resize',()=>{if(innerWidth>900)close()});
+
+ /* rotating word */
+ const words=['websites','mobile apps','user flows','design systems','brand launches'],rw=$('#rw');
+ if(!RM){let wi=0;(async()=>{const s=ms=>new Promise(r=>setTimeout(r,ms));for(;;){await s(2200);const w=rw.textContent;for(let i=w.length;i>=0;i--){rw.textContent=w.slice(0,i);await s(36)}wi=(wi+1)%words.length;const n=words[wi];for(let i=1;i<=n.length;i++){rw.textContent=n.slice(0,i);await s(60)}}})()}
+
+ /* hero deck: three landscape windows, auto-cycling */
+ const deck=$('#deck'),dks=$('#dks'),dk=$$('#dks .dk'),dkb=$$('#deck .dkn button');let dcur=0,dtm=0,dpaused=false,dvis=true;const DUR=5200;
+ const dset=i=>{dcur=(i+dk.length)%dk.length;dk.forEach((d,k)=>{const p=(k-dcur+dk.length)%dk.length;d.dataset.p=p;d.tabIndex=p===0?0:-1;d.setAttribute('aria-hidden',p===0?'false':'true')});dkb.forEach((b,k)=>b.setAttribute('aria-pressed',k===dcur));
+  const bar=dkb[dcur].querySelector('i');bar.style.animation='none';bar.offsetWidth;bar.style.animation=''};
+ const dsched=()=>{clearTimeout(dtm);if(RM||dpaused||!dvis)return;dtm=setTimeout(()=>{dset(dcur+1);dsched()},DUR)};
+ if(!RM)deck.classList.add('play');deck.style.setProperty('--dur',DUR+'ms');
+ dk.forEach((d,k)=>d.addEventListener('click',e=>{if(d.dataset.p!=='0'){e.preventDefault();dset(k);dsched()}}));
+ dkb.forEach((b,k)=>b.addEventListener('click',()=>{dset(k);dsched()}));
+ const dhold=on=>{if(dpaused===on)return;dpaused=on;deck.classList.toggle('hold',on);if(on)clearTimeout(dtm);else{dset(dcur);dsched()}};
+ dks.addEventListener('pointerenter',()=>dhold(true));dks.addEventListener('pointerleave',()=>dhold(false));
+ deck.addEventListener('focusin',()=>dhold(true));deck.addEventListener('focusout',e=>{if(!deck.contains(e.relatedTarget))dhold(false)});
+ new IntersectionObserver(es=>es.forEach(e=>{dvis=e.isIntersecting;dvis?dsched():clearTimeout(dtm)})).observe(deck);
+ dset(0);dsched();
+ /* Styke window cycles through its hover states */
+ const cy=$$('#dks .vst .cy');let ci=0;if(!RM)setInterval(()=>{if(!dvis)return;cy[ci].classList.remove('on');ci=(ci+1)%cy.length;cy[ci].classList.add('on')},1700);
+ if(FINE&&!RM){deck.addEventListener('pointermove',e=>{const r=deck.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;dks.style.transform=`perspective(1400px) rotateY(${x*8}deg) rotateX(${-y*6}deg)`});deck.addEventListener('pointerleave',()=>dks.style.transform='')}
+
+ /* result numbers count up with separators */
+ const rio=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;rio.unobserve(e.target);if(RM)return;const n=+e.target.dataset.to,t0=performance.now();const f=t=>{const p=Math.min(1,(t-t0)/1600);e.target.textContent=Math.round(n*(1-Math.pow(1-p,3))).toLocaleString('en-GB');if(p<1)requestAnimationFrame(f)};e.target.textContent='0';requestAnimationFrame(f)}),{threshold:.6});$$('[data-to]').forEach(e=>rio.observe(e));
+
+ /* count up */
+ const cio=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;cio.unobserve(e.target);if(RM)return;const n=+e.target.dataset.count,t0=performance.now();const f=t=>{const p=Math.min(1,(t-t0)/1100);e.target.textContent=Math.round(n*(1-Math.pow(1-p,3)));if(p<1)requestAnimationFrame(f)};requestAnimationFrame(f)}));$$('[data-count]').forEach(e=>cio.observe(e));
+
+ /* magnetic buttons */
+ if(FINE&&!RM)$$('.btn,.next .go').forEach(b=>{b.addEventListener('pointermove',e=>{const r=b.getBoundingClientRect();b.style.transform=`translate(${(e.clientX-r.left-r.width/2)*.18}px,${(e.clientY-r.top-r.height/2)*.25}px)`});b.addEventListener('pointerleave',()=>b.style.transform='')});
+
+ /* work filter + view cursor */
+ const fb=$$('.filters button'),cards=$$('.wc');
+ fb.forEach(b=>b.addEventListener('click',()=>{fb.forEach(x=>x.setAttribute('aria-pressed',x===b));const f=b.dataset.f;cards.forEach(c=>c.classList.toggle('dim',f!=='all'&&!c.dataset.k.includes(f)))}));
+ const cv=$('#cview');
+ if(FINE){let x=0,y=0,tx=0,ty=0,raf=0;const loop=()=>{x+=(tx-x)*.22;y+=(ty-y)*.22;cv.style.left=x+'px';cv.style.top=y+'px';raf=requestAnimationFrame(loop)};
+  cards.forEach(c=>{c.addEventListener('pointerenter',e=>{tx=x=e.clientX;ty=y=e.clientY;cv.classList.add('on');if(!raf)loop()});c.addEventListener('pointermove',e=>{tx=e.clientX;ty=e.clientY});c.addEventListener('pointerleave',()=>{cv.classList.remove('on');cancelAnimationFrame(raf);raf=0})})}
+
+ /* tablists (tabs + process steppers) */
+ $$('[role=tablist]').forEach(tl=>{const tabs=[...tl.querySelectorAll('[role=tab]')];const isSteps=tl.classList.contains('steps');const panels=isSteps?[...tl.parentElement.querySelectorAll('[role=tabpanel]')]:tabs.map(t=>document.getElementById(t.getAttribute('aria-controls')));
+  const sel=t=>{const k=tabs.indexOf(t);tabs.forEach((x,i)=>{const on=x===t;x.setAttribute('aria-selected',on);x.tabIndex=on?0:-1;if(isSteps)x.classList.toggle('done',i<k);panels[i].hidden=!on});if(isSteps)tl.style.setProperty('--f',k/(tabs.length-1))};
+  tabs.forEach((t,i)=>{t.addEventListener('click',()=>sel(t));t.addEventListener('keydown',e=>{let j=null;if(e.key==='ArrowRight')j=(i+1)%tabs.length;if(e.key==='ArrowLeft')j=(i-1+tabs.length)%tabs.length;if(e.key==='Home')j=0;if(e.key==='End')j=tabs.length-1;if(j!==null){e.preventDefault();tabs[j].focus();sel(tabs[j])}})})});
+
+ /* RKY page explorer */
+ const notes={home:'Home: two routes from the first screen, "Find my course" or a two-minute quiz.',courses:'Courses: filter chips separate live classes, pre-recorded courses and work experience.','cohort-calendar':'Cohort calendar: upcoming start dates in one list, with a "Help me choose" option.','career-shop':'Career shop: CV, LinkedIn and interview services, sold with the same card pattern.',jobs:'Jobs: a searchable board with filters for visa sponsorship and remote roles.',about:'About: the mission in one line, over a photo of the community.',affiliate:'Affiliate: a short pitch with two actions, create an account or log in.',contact:'Contact: a short form beside a WhatsApp option for quicker help.'};
+ const pb=$$('#ptabs button'),pimg=$('#pimg'),purl=$('#purl'),pnote=$('#pnote');
+ pb.forEach(b=>b.addEventListener('click',()=>{pb.forEach(x=>x.setAttribute('aria-pressed',x===b));const p=b.dataset.p;pimg.classList.add('out');const n=new Image();n.src='assets/rky/'+p+'.webp';const sw=()=>{pimg.src=n.src;pimg.alt='RKY Careers live page: '+b.textContent;pimg.classList.remove('out')};(n.decode?n.decode():Promise.reject()).then(sw,()=>setTimeout(sw,250));purl.textContent=b.dataset.u;pnote.textContent=notes[p]}));
+
+ /* Styke compare */
+ const cmp=$('#cmp'),rg=cmp.querySelector('input');rg.addEventListener('input',()=>cmp.style.setProperty('--x',rg.value+'%'));
+ /* service picker for the compare slider */
+ const svb=$$('#svc button'),cA=$('#cmpA'),cB=$('#cmpB'),thumbs=$$('.sthumbs img');
+ const mark=()=>{const a=cA.getAttribute('src'),b=cB.getAttribute('src');thumbs.forEach(t=>t.classList.toggle('on',t.getAttribute('src')===a||t.getAttribute('src')===b))};
+ svb.forEach(b=>b.addEventListener('click',()=>{svb.forEach(x=>x.setAttribute('aria-pressed',x===b));cmp.classList.add('sw8');const a='assets/hd/'+b.dataset.a+'.webp',h='assets/hd/'+b.dataset.b+'.webp';
+  const ia=new Image(),ib=new Image();ia.src=a;ib.src=h;Promise.all([ia,ib].map(i=>i.decode?i.decode().catch(()=>{}):0)).then(()=>{cA.src=a;cB.src=h;cA.alt='Styke desktop landing page, default state with '+b.textContent+' in front.';cmp.classList.remove('sw8');mark()})}));
+ mark();
+ /* first time the slider is seen, sweep the handle once to show it moves */
+ if(!RM){const sio=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;sio.disconnect();const k=[50,82,18,50],t0=performance.now(),D=2400;const f=t=>{const p=Math.min(1,(t-t0)/D),seg=Math.min(2,Math.floor(p*3)),q=p*3-seg,ease=q<.5?2*q*q:1-Math.pow(-2*q+2,2)/2,v=k[seg]+(k[seg+1]-k[seg])*ease;cmp.style.setProperty('--x',v+'%');rg.value=v;if(p<1)requestAnimationFrame(f)};setTimeout(()=>requestAnimationFrame(f),500)}),{threshold:.6});sio.observe(cmp)}
+ /* app screen gallery arrows */
+ const gal=$('#gal'),gstep=()=>gal.querySelector('figure').getBoundingClientRect().width+18;
+ $('#galP').addEventListener('click',()=>gal.scrollBy({left:-gstep()*2,behavior:RM?'auto':'smooth'}));$('#galN').addEventListener('click',()=>gal.scrollBy({left:gstep()*2,behavior:RM?'auto':'smooth'}));
+ /* RKY process: guided tour that plays itself until the visitor takes over */
+ const tour=$('#tour');if(tour){const stl=tour.querySelector('.steps'),stb=[...stl.querySelectorAll('[role=tab]')],tpl=$('#tplay');let tt=0,ton=!RM,tvis=false,thold=false;const TD=6500;tour.style.setProperty('--td',TD+'ms');
+  const cur=()=>stb.findIndex(b=>b.getAttribute('aria-selected')==='true');
+  const restartBar=()=>{const b=stb[cur()];b.classList.remove('rs');void b.offsetWidth};
+  const tsched=()=>{clearTimeout(tt);tour.classList.toggle('play',ton);if(!ton||!tvis||thold)return;tt=setTimeout(()=>{stb[(cur()+1)%stb.length].click();tour.dataset.auto='1';tsched()},TD)};
+  const setOn=v=>{ton=v;tpl.setAttribute('aria-pressed',v);tpl.querySelector('.tx').textContent=v?'Pause tour':'Play tour';tsched()};
+  stb.forEach(b=>b.addEventListener('click',e=>{if(e.isTrusted)setOn(false);cycUI()}));
+  tpl.addEventListener('click',()=>setOn(!ton));
+  tour.addEventListener('pointerenter',()=>{thold=true;tour.classList.add('hold');clearTimeout(tt)});tour.addEventListener('pointerleave',()=>{thold=false;tour.classList.remove('hold','play');void tour.offsetWidth;tsched()});
+  new IntersectionObserver(es=>es.forEach(e=>{tvis=e.isIntersecting;tvis?tsched():clearTimeout(tt)}),{threshold:.35}).observe(tour);
+  /* the UI step cycles through live pages while it is open */
+  let ctm=0;const cycUI=()=>{clearInterval(ctm);const c=tour.querySelector('.spanel:not([hidden]) .cyc');if(!c||RM)return;const im=[...c.children];let i=0;im.forEach((m,k)=>m.classList.toggle('on',k===0));ctm=setInterval(()=>{im[i].classList.remove('on');i=(i+1)%im.length;im[i].classList.add('on')},1500)};
+  tsched()}
+
+
+ /* Styke booking flow with pins */
+ const SF=[{t:'Browse',img:'st-browse',pins:[[52,12,'<b>Location first.</b> The home screen starts from where the user is, so suggestions are nearby.'],[78,19,'<b>Search and filters</b> sit at the top, with category chips one tap away.'],[50,45,'<b>Destination cards</b> show the photo, place, price and who is already going.']]},
+  {t:'Detail',img:'st-detail',pins:[[50,16,'<b>The photo leads.</b> A large image sells the trip before any text.'],[73,38.5,'<b>Rating and location</b> sit beside the name, so people can judge the trip at a glance.'],[48,46,'<b>Who\'s going.</b> Faces of travellers already booked build trust.'],[89,92,'<b>Price and Book Now</b> stay at the bottom, in reach of a thumb.']]},
+  {t:'Book',img:'st-book',pins:[[86,22,'<b>Trip summary</b> repeats the place and dates, so people know exactly what they are paying for.'],[76,46,'<b>Saved cards</b> with the default marked, plus a way to add a new method.'],[80,65,'<b>Cancellation policy</b> is shown before payment, not hidden after it.']]}];
+ let si=0;const sscr=$('#sscr'),spn=$('#spn'),sttl=$('#sttl'),sbtn=$$('#sflow .stepper button'),simg=sscr.querySelector('img');
+ const pinNote=(p,b)=>{spn.innerHTML=p[2];sscr.querySelectorAll('.pin').forEach(x=>x.setAttribute('aria-pressed',x===b))};
+ const sShow=i=>{si=(i+SF.length)%SF.length;const s=SF[si];sbtn.forEach((b,k)=>b.setAttribute('aria-pressed',k===si));sttl.textContent=s.t;
+  simg.style.opacity=0;setTimeout(()=>{simg.src='assets/hd/'+s.img+'.webp';simg.alt='Styke app, '+s.t+' screen';simg.style.opacity=1},RM?0:170);
+  sscr.querySelectorAll('.pin').forEach(p=>p.remove());s.pins.forEach((p,k)=>{const b=document.createElement('button');b.className='pin';b.type='button';b.textContent=k+1;b.style.left=p[0]+'%';b.style.top=p[1]+'%';b.setAttribute('aria-label','Note '+(k+1));b.setAttribute('aria-pressed','false');b.addEventListener('click',()=>pinNote(p,b));sscr.appendChild(b)});
+  pinNote(s.pins[0],sscr.querySelector('.pin'))};
+ sbtn.forEach((b,k)=>b.addEventListener('click',()=>sShow(k)));$('#sprev').addEventListener('click',()=>sShow(si-1));$('#snext').addEventListener('click',()=>sShow(si+1));sShow(0);
+
+ /* Budget prototype: [target, left%, top%, width%, height%, label, highlight] */
+ const TAB=[['home',2,89,18,10,'Home tab'],['summary',20,89,18,10,'Summary tab'],['add1',40,87,20,12,'Add expense'],['wallet',62,89,18,10,'Wallet tab'],['profile',80,89,18,10,'Profile tab']];
+ const tabs=hi=>TAB.map(t=>t[0]===hi?[...t,1]:t);
+ const S={home:{t:'Home',img:'bu-home',n:'<b>Home</b>The balance card shows money left against the monthly budget, then the top spending category and each category\'s progress. Try the <b>+</b> button.',h:tabs('add1')},
+  summary:{t:'Summary',img:'bu-summary',n:'<b>Summary</b>The month as one ring chart. Each category keeps the same colour here and in the list underneath.',h:tabs()},
+  add1:{t:'Add expense · empty',img:'bu-add1',n:'<b>Add expense</b>Amount first, then a category chip, then an optional note. "Save" stays grey until the form is valid. Tap the amount field.',h:[['add2',4,18,92,8,'Enter an amount',1],...tabs()]},
+  add2:{t:'Add expense · filled',img:'bu-add2',n:'<b>Ready to save</b>With an amount and a category chosen, the button turns purple. Tap <b>Save expenses</b>.',h:[['add3',3,74,94,8,'Save expenses',1],...tabs()]},
+  add3:{t:'Confirmation',img:'bu-add3',n:'<b>Confirmation</b>A clear message that the expense was added. The history opens next.',h:[['hist',0,0,100,100,'Continue to expense history']],auto:'hist'},
+  hist:{t:'Expense history',img:'bu-hist',n:'<b>Expense history</b>Grouped by day, with a running total for the month at the top. Tap <b>Back</b> to return home.',h:[['home',2,7,24,6,'Back to home',1],...tabs()]},
+  wallet:{t:'Wallet',img:'bu-wallet',n:'<b>Wallet</b>Balance, the linked bank and recent transactions. Tap <b>Add Money</b>.',h:[['money',6,32,44,7,'Add money',1],...tabs()]},
+  money:{t:'Add money',img:'bu-money',n:'<b>Add money</b>A bottom sheet keeps the wallet in view: enter an amount, pick the linked bank, then add. Tap above the sheet to close it.',h:[['wallet',0,0,100,27,'Close the sheet',1]]},
+  profile:{t:'Profile',img:'bu-profile',n:'<b>Profile</b>Preferences, notifications and security, grouped into short lists with toggles.',h:tabs()}};
+ const pimg2=$('#pimg2'),hots=$('#hots'),ptl=$('#ptl'),pnow=$('#pnow'),pj=$$('#pjump button'),pscr=$('#pscr');let atimer;
+ const base=k=>['add1','add2','add3','hist'].includes(k)?'add1':k==='money'?'wallet':k;
+ const go=(k,focus)=>{const s=S[k];clearTimeout(atimer);pimg2.style.opacity=.25;setTimeout(()=>{pimg2.src='assets/scr/'+s.img+'.webp';pimg2.alt='Budgeting app: '+s.t+' screen';pimg2.style.opacity=1},RM?0:130);
+  ptl.textContent=s.t;pnow.innerHTML=s.n;pj.forEach(b=>b.setAttribute('aria-pressed',b.dataset.go===base(k)));
+  hots.innerHTML='';s.h.forEach(h=>{if(h[0]===k)return;const b=document.createElement('button');b.type='button';b.className='hot'+(h[6]?' k':'');b.style.cssText=`left:${h[1]}%;top:${h[2]}%;width:${h[3]}%;height:${h[4]}%`;b.setAttribute('aria-label',h[5]);b.addEventListener('click',()=>go(h[0],true));hots.appendChild(b)});
+  if(s.auto)atimer=setTimeout(()=>go(s.auto),2400);
+  if(focus){const f=hots.querySelector('.hot.k')||hots.querySelector('.hot');f&&f.focus({preventScroll:true})}};
+ pimg2.style.transition='opacity .2s';
+ pj.forEach(b=>b.addEventListener('click',()=>go(b.dataset.go)));
+ const ht=$('#hintT');ht.addEventListener('click',()=>{const on=ht.getAttribute('aria-pressed')!=='true';ht.setAttribute('aria-pressed',on);pscr.classList.toggle('hints',on)});
+ go('home');
+ /* flow diagram drives the prototype */
+ const cols=$$('#flow .fc');cols.forEach(c=>c.querySelector('button').addEventListener('click',()=>{cols.forEach(o=>{o.classList.toggle('on',o===c);o.querySelector('button').setAttribute('aria-pressed',o===c)});go(c.dataset.go);toast(S[c.dataset.go].t+' is now on the prototype phone below')}));
+
+ /* swatches */
+ $$('.sw').forEach(s=>s.addEventListener('click',()=>copy(s.dataset.hex)));
+
+ /* campaigns lightbox */
+ const cc=$$('.cc'),lb=$('#lb');let li=0;
+ const lshow=i=>{li=(i+cc.length)%cc.length;const c=cc[li],im=c.querySelector('img');$('#lbi').src=im.src;$('#lbi').alt=im.alt;$('#lbt').textContent=c.dataset.t;$('#lbd').textContent=c.dataset.d;$('#lbr').textContent=c.dataset.r;$('#lbr').hidden=!c.dataset.r};
+ cc.forEach((c,i)=>c.addEventListener('click',()=>{lshow(i);lb.showModal?lb.showModal():lb.setAttribute('open','')}));
+ $('#lbp').addEventListener('click',()=>lshow(li-1));$('#lbn').addEventListener('click',()=>lshow(li+1));$('#lbc').addEventListener('click',()=>lb.close());
+ lb.addEventListener('click',e=>{if(e.target===lb)lb.close()});lb.addEventListener('keydown',e=>{if(e.key==='ArrowRight')lshow(li+1);if(e.key==='ArrowLeft')lshow(li-1)});
+
+ /* motion */
+ $$('.mv').forEach(m=>{const v=m.querySelector('video'),b=m.querySelector('.pl');if(!v||!b)return;
+  const play=()=>{v.play().then(()=>{m.classList.add('playing');b.textContent='❚❚';b.setAttribute('aria-label','Pause')}).catch(()=>{})},stop=()=>{v.pause();m.classList.remove('playing');b.textContent='▶';b.setAttribute('aria-label','Play')};
+  b.addEventListener('click',()=>v.paused?play():stop())});
+
+ /* reveal */
+ if(!RM){const els=$$('.rv');els.forEach(el=>{const sib=[...el.parentElement.children].filter(c=>c.classList.contains('rv'));el.style.setProperty('--d',Math.min(sib.indexOf(el),5)*0.07+'s')});
+  const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('vis');io.unobserve(e.target)}}),{rootMargin:'0px 0px -4% 0px',threshold:0});els.forEach(el=>io.observe(el))}
+
+ /* nav + toc active states, progress */
+ const navA=$$('.nav .links a');
+ const nio=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){const id=e.target.id;navA.forEach(a=>a.classList.toggle('on',a.getAttribute('href')==='#'+id))}}),{rootMargin:'-45% 0px -50% 0px'});
+ ['top','work','rky','styke','budget','campaigns','motion','experience','contact'].forEach(id=>nio.observe(document.getElementById(id)));
+ $$('.toc').forEach(t=>{const ls=[...t.querySelectorAll('a')];const tio=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)ls.forEach(a=>a.classList.toggle('on',a.getAttribute('href')==='#'+e.target.id))}),{rootMargin:'-35% 0px -60% 0px'});ls.forEach(a=>tio.observe(document.querySelector(a.getAttribute('href'))))});
+ const nav=$('.nav');let tk=false;addEventListener('scroll',()=>{if(tk)return;tk=true;requestAnimationFrame(()=>{const h=document.documentElement;nav.style.setProperty('--p',(h.scrollTop/Math.max(1,h.scrollHeight-innerHeight)).toFixed(4));tk=false})},{passive:true});
+ window.__ok=1;}
+</script>
+<script>
+{/* ===== v6: interaction layer ===== */
+const RM=matchMedia('(prefers-reduced-motion: reduce)').matches,FINE=matchMedia('(hover:hover) and (pointer:fine)').matches,$=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+
+/* "try it" hints beside chapters that respond to touch */
+const ICON='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 11V5.5a1.5 1.5 0 0 1 3 0V11m0-1.5a1.5 1.5 0 0 1 3 0V11m0-.5a1.5 1.5 0 0 1 3 0V15a6 6 0 0 1-6 6h-1a6 6 0 0 1-5-2.7L4.3 15a1.5 1.5 0 0 1 2.4-1.8L9 15.5"/></svg>';
+const HINTS={'rky-process':'Plays itself · tap any step','rky-site':'Click through the pages','rky-why':'Open each one','rky-sys':'Click to copy','st-web':'Drag the handle','st-app':'Tap the orange pins','st-sys':'Click to copy','bu-flow':'Tap a branch','bu-proto':'Tap the phone','bu-sys':'Click to copy'};
+Object.entries(HINTS).forEach(([id,t])=>{const eb=document.querySelector('#'+id+' > .eyebrow');if(eb)eb.insertAdjacentHTML('afterend','<span class="try">'+ICON+t+'</span>')});
+{const eb=$('#campaigns > .eyebrow');if(eb)eb.insertAdjacentHTML('afterend','<span class="try">'+ICON+'Tap any piece</span>')}
+
+/* hero name: letters that spring when touched */
+const h1=$('.hero h1');
+if(h1){h1.setAttribute('aria-label',[...h1.querySelectorAll(':scope > span')].map(x=>x.textContent.trim()).join(' '));let n=0;
+ h1.querySelectorAll(':scope > span').forEach(sp=>{const t=sp.textContent;sp.setAttribute('aria-hidden','true');sp.textContent='';[...t].forEach(c=>{const e=document.createElement('span');e.className=c===' '?'sp-gap':'ch';e.textContent=c===' '?'':c;e.style.setProperty('--i',n++);sp.appendChild(e)})});
+ if(!RM){const wave=()=>{h1.classList.remove('wave');void h1.offsetWidth;h1.classList.add('wave')};setTimeout(wave,1300);h1.addEventListener('click',wave);h1.addEventListener('animationend',e=>{if(e.target===h1.lastElementChild.lastElementChild)h1.classList.remove('wave')})}}
+
+/* headings rise in word by word */
+if(!RM){const heads=$$('.h2, .chap > h3, .cover h2, .contact h2');
+ heads.forEach(h=>{let i=0;const walk=node=>{[...node.childNodes].forEach(c=>{if(c.nodeType===3){const parts=c.textContent.split(/(\s+)/);const f=document.createDocumentFragment();parts.forEach(p=>{if(!p)return;if(/^\s+$/.test(p)){f.appendChild(document.createTextNode(' '));return}const w=document.createElement('span');w.className='wd';const s=document.createElement('span');s.textContent=p;s.style.setProperty('--i',i++);w.appendChild(s);f.appendChild(w)});c.replaceWith(f)}else if(c.nodeType===1&&c.tagName!=='BR')walk(c)})};walk(h);h.classList.add('sr')});
+ const hio=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');hio.unobserve(e.target)}}),{rootMargin:'0px 0px -8% 0px'});heads.forEach(h=>hio.observe(h))}
+
+/* what the cursor says over each kind of thing */
+const LABELS=[['.wc','View case'],['#dks .dk','Open'],['.cc','Open'],['.mv .vb','Play'],['.sw','Copy'],['#cmp','Drag'],['#gal','Scroll'],['#sscr','Tap a pin'],['#pscr','Tap'],['.mail .big','Email me']];
+LABELS.forEach(([s,l])=>$$(s).forEach(e=>e.dataset.cur=l));
+
+/* spotlight on cards */
+$$('.cd, .ship > div, .decisions details').forEach(e=>e.classList.add('sp'));
+
+if(FINE){
+ /* cursor follower */
+ const cur=document.createElement('div');cur.className='cur off';cur.setAttribute('aria-hidden','true');cur.innerHTML='<div class="r"><b></b></div><div class="d"></div>';document.body.appendChild(cur);
+ const ring=cur.firstChild,lab=ring.firstChild,dot=cur.lastChild;let mx=-100,my=-100,rx=-100,ry=-100,lastLab='';
+ const look=(tg,x,y)=>{if(!tg||!tg.closest)return;
+  const t=tg.closest('[data-cur]');
+  if(t){const l=t.dataset.cur;if(l!==lastLab){lab.textContent=l+' →';lastLab=l;cur.style.setProperty('--w',Math.max(92,l.length*8.4+52)+'px')}cur.classList.add('lab');cur.classList.remove('hov')}
+  else{cur.classList.remove('lab');lastLab='';cur.classList.toggle('hov',!!tg.closest('a,button,summary,[role=tab],input,label,.ch'))}
+  /* spotlight position */
+  const sp=tg.closest('.sp');if(sp){const r=sp.getBoundingClientRect();sp.style.setProperty('--mx',x-r.left+'px');sp.style.setProperty('--my',y-r.top+'px')}};
+ addEventListener('pointermove',e=>{if(e.pointerType!=='mouse')return;mx=e.clientX;my=e.clientY;cur.classList.remove('off');look(e.target,mx,my)},{passive:true});
+ /* after a scroll the thing under the pointer has changed */
+ let sk=false;addEventListener('scroll',()=>{if(sk||mx<0)return;sk=true;requestAnimationFrame(()=>{look(document.elementFromPoint(mx,my),mx,my);sk=false})},{passive:true});
+ document.addEventListener('pointerleave',()=>cur.classList.add('off'));
+ addEventListener('pointerdown',()=>cur.classList.add('down'));addEventListener('pointerup',()=>cur.classList.remove('down'));
+ const loop=()=>{rx+=(mx-rx)*.2;ry+=(my-ry)*.2;ring.style.translate=rx+'px '+ry+'px';dot.style.translate=mx+'px '+my+'px';requestAnimationFrame(loop)};
+ if(!RM)loop();else{addEventListener('pointermove',()=>{ring.style.translate=mx+'px '+my+'px';dot.style.translate=mx+'px '+my+'px'},{passive:true})}
+
+ /* 3D tilt with glare on project cards and campaign tiles */
+ if(!RM)$$('.wc, .cc').forEach(c=>{c.classList.add('tilt');const g=document.createElement('span');g.className='glare';g.setAttribute('aria-hidden','true');c.appendChild(g);
+  const max=c.classList.contains('big')?4:7;
+  c.addEventListener('pointermove',e=>{if(c.classList.contains('dim'))return;const r=c.getBoundingClientRect(),px=(e.clientX-r.left)/r.width,py=(e.clientY-r.top)/r.height;
+   c.style.transition='transform .18s ease-out,opacity .35s,border-color .3s';c.style.transform=`perspective(1100px) rotateX(${(.5-py)*max}deg) rotateY(${(px-.5)*max}deg) translateY(-4px)`;c.style.setProperty('--gx',px*100+'%');c.style.setProperty('--gy',py*100+'%')});
+  c.addEventListener('pointerleave',()=>{c.style.transition='transform .7s cubic-bezier(.2,.75,.2,1),opacity .35s,border-color .3s';c.style.transform='';setTimeout(()=>{if(!c.matches(':hover'))c.style.transition=''},720)})});
+
+ /* more things pull toward the pointer */
+ if(!RM)$$('.galb button, .tplay, #copyM, .dkn button, .filters button').forEach(b=>{b.addEventListener('pointermove',e=>{const r=b.getBoundingClientRect();b.style.translate=`${(e.clientX-r.left-r.width/2)*.2}px ${(e.clientY-r.top-r.height/2)*.25}px`});b.addEventListener('pointerleave',()=>b.style.translate='')});
+}
+
+/* a small burst wherever something is pressed */
+if(!RM)document.addEventListener('pointerdown',e=>{const t=e.target.closest&&e.target.closest('.btn,button,[role=tab],.wc,.cc,.sw,summary,.dk');if(!t)return;const b=document.createElement('span');b.className='burst';b.style.left=e.clientX+'px';b.style.top=e.clientY+'px';
+ for(let k=0;k<6;k++){const i=document.createElement('i');i.style.setProperty('--a',k*60+'deg');b.appendChild(i)}document.body.appendChild(b);setTimeout(()=>b.remove(),650)},{passive:true});
+
+/* back to top with a progress ring */
+const btt=document.createElement('button');btt.type='button';btt.className='btt';btt.setAttribute('aria-label','Back to top');btt.innerHTML='<svg viewBox="0 0 52 52" aria-hidden="true"><circle class="bg" cx="26" cy="26" r="24"/><circle class="fg" cx="26" cy="26" r="24"/></svg><b aria-hidden="true">↑</b>';document.body.appendChild(btt);
+btt.addEventListener('click',()=>scrollTo({top:0,behavior:RM?'auto':'smooth'}));
+
+/* everything that follows the scroll */
+const mq=$('.mq'),mqt=mq&&mq.querySelector('.t'),mqs=mq?[...mq.querySelectorAll('span')]:[];
+const covers=$$('.cover .art'),wcs=$$('.wc'),deck=$('#deck'),xtl=$('.xp .tl'),roles=$$('.xp .role');
+let lastY=scrollY,vel=0,mqx=0,dir=-1,mqHover=false,ticking=false;
+if(mq&&!RM){mq.classList.add('mqjs');mq.addEventListener('pointerenter',()=>mqHover=true);mq.addEventListener('pointerleave',()=>mqHover=false)}
+const vis=el=>{const r=el.getBoundingClientRect();return r.bottom>-200&&r.top<innerHeight+200?r:null};
+const onScroll=()=>{const H=document.documentElement,p=H.scrollTop/Math.max(1,H.scrollHeight-innerHeight);btt.style.setProperty('--p',p.toFixed(4));btt.classList.toggle('on',scrollY>innerHeight*.9);
+ if(RM)return;const vh=innerHeight;
+ covers.forEach(a=>{const r=vis(a);if(r)a.style.setProperty('--py',((r.top+r.height/2-vh/2)*-.08).toFixed(1)+'px')});
+ wcs.forEach(c=>{const r=vis(c);if(r)c.style.setProperty('--py',((r.top+r.height/2-vh/2)*-.035).toFixed(1)+'px')});
+ if(deck){const y=Math.min(scrollY,vh);deck.style.setProperty('--hs',(1-y/vh*.08).toFixed(4));deck.style.setProperty('--hy',(y*.12).toFixed(1)+'px')}
+ if(xtl){const r=xtl.getBoundingClientRect();const f=Math.max(0,Math.min(1,(vh*.7-r.top)/r.height));xtl.style.setProperty('--fill',f.toFixed(3));roles.forEach(ro=>ro.classList.toggle('lit',ro.getBoundingClientRect().top+28<vh*.7))}
+};
+addEventListener('scroll',()=>{if(ticking)return;ticking=true;requestAnimationFrame(()=>{onScroll();ticking=false})},{passive:true});addEventListener('resize',onScroll);onScroll();
+
+/* marquee: drifts on its own, speeds up and turns with the scroll */
+if(mqt&&!RM){let mvis=true;new IntersectionObserver(es=>es.forEach(e=>mvis=e.isIntersecting)).observe(mq);
+ const step=()=>{const y=scrollY,d=y-lastY;lastY=y;if(d)dir=d>0?-1:1;vel+=(Math.min(60,Math.abs(d))-vel)*.12;
+  if(mvis){const half=mqt.scrollWidth/2,sp=(mqHover?.25:1)*(0.6+vel*.35);mqx+=dir*sp;if(mqx<=-half)mqx+=half;if(mqx>0)mqx-=half;mqt.style.transform=`translate3d(${mqx}px,0,0)`;
+   const sk=Math.max(-10,Math.min(10,vel*-dir*.35));if(Math.abs(sk-(+mq.dataset.sk||0))>.2){mq.style.setProperty('--sk',sk.toFixed(1)+'deg');mq.dataset.sk=sk}}
+  requestAnimationFrame(step)};requestAnimationFrame(step)}
+}
+
+</script>
+</body>
+</html>
